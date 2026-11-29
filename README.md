@@ -4,7 +4,7 @@
 
 ### Data-driven machines, items & mobs for Minecraft — **no client mods**, rendered through a self-delivered resource pack.
 
-[![](https://img.shields.io/badge/Minecraft-1.21%2B-green)](https://www.minecraft.net/)
+[![](https://img.shields.io/badge/Minecraft-1.21%20%E2%80%93%2026.3-green)](https://www.minecraft.net/)
 [![](https://img.shields.io/badge/Server-Paper%20%7C%20Spigot-orange)](https://papermc.io/)
 [![](https://img.shields.io/badge/Java-21-blue)](https://adoptium.net/)
 [![](https://img.shields.io/badge/version-1.3.0-red)](https://github.com/Tariux/MinePlus/releases)
@@ -22,7 +22,7 @@
 
 ## 🎯 The Big Idea
 
-Mineplus is a **server-side infrastructure core** for Paper/Spigot 1.21+ that turns Blockbench models (`.bbmodel`) into living, collidable, interactive machines, custom items, animated mobs and more. It renders through **two axes you choose per model**, and neither requires a client mod:
+Mineplus is a **server-side infrastructure core** for Paper/Spigot 1.21 through 26.3 — one jar, compiled against the Spigot stubs only, with every version-specific API resolved at runtime (see [version compatibility](docs/version-compatibility.md)) — that turns Blockbench models (`.bbmodel`) into living, collidable, interactive machines, custom items, animated mobs and more. It renders through **two axes you choose per model**, and neither requires a client mod:
 
 - 📦 **Resource-pack axis (primary)** — the model compiles into the pack at its authored fidelity: real textures, real UVs, animations baked into item frames, oversized blocks window-fitted exactly. The pack is generated, hosted and auto-delivered by the plugin; players accept once.
 - 🧊 **Virtual / texel axis (built-in option)** — the model is mosaic'd out of vanilla `BlockDisplay` entities, with per-pixel texel baking reconstructing real textures from a 66-entry vanilla palette. No pack involved — and it is also the automatic fallback whenever pack rendering is unavailable or declined, so content never breaks, only degrades.
@@ -58,14 +58,17 @@ What does that mean for your server?
 - 💾 **SQLite persistence, off the main thread** — HikariCP-pooled connections with an asynchronous write-behind queue; gameplay never blocks on disk I/O.
 - 🔫 **Shared combat services** — a Core-side projectile simulation (spread, drop, drag, falloff, penetration, ricochet, headshots) with budgeted particles and sound resolution, a held-item input seam that routes presses and freezes vanilla interactions for the items a module owns, and a deferred magazine model so a gun never rewrites the held stack mid-fire. Modules ship weapon definitions, not physics loops.
 - 🐄 **Budgeted mob behavior engine** — per-entity-type profiles of interval-gated actions, arbitrated by anchored activity claims so scenarios can't fight over one mob or wander outside their area; ground-probed navigation, leg-by-leg journeys with stall recovery, crew cohesion, and hard per-run caps on time, block edits and spawns. Lazy: it costs nothing until a module registers a profile.
-- 🖥️ **Built-in admin CLI** — inspect, respawn, reload, and diagnose every instance live.
+- 🐖 **Custom mobs on vanilla bases** — a custom mob is a real vanilla entity (hitbox, damage, knockback, shadow, death) carrying a Mineplus identity and a Blockbench rig posed as `ItemDisplay` parts. Pick the mind per mob: a Core behavior profile, or the base type's own engine AI (`vanillaAi`) so the server pathfights and swings while the plugin only dresses it up. Cost is bounded by render distance, a quarter-rate tier, and display diffing.
+- 🧊 **Custom blocks from JSON** — `blocks/<namespace>/<id>.json` gives you a breakable, placeable, collidable custom block on the existing pack/lattice primitives: hardness with real destroy stages and tool gating, drops, `events` actions on place/break/right-click, autoplay clips, and persistence across restarts.
+- 🎯 **Shape atlas & hybrid fitter collision** — collision shapes built from the server's own block shapes, cached on disk, and fitted per model (`AUTO`, `BLUEPRINT`, `FILL`, `HYBRID`) with realising backends and `/mineplus collision` diagnostics.
+- 🖥️ **Built-in admin CLI** — inspect, respawn, reload, diagnose and benchmark every instance live, with `blocks`, `pack`, `render`, `mob`, `perf` and `collision` tooling.
 - 🧰 **Pure-Java toolkit subsystems** — research trees with budget-gated unlocks, a minigame state machine + map/instance toolkit with a Bukkit adapter, a cross-server message bus (Redis pub/sub over plain sockets or a file spool — no client jar), energy/kinetic grid networks with post-tick balancing, health-threshold boss-fight phases, isolated hot-reload steps and a dependency-ordered asset pipeline. See the [toolkit docs](docs/developer-api.md#toolkit-subsystems-pure-java).
 
 ---
 
 ## 🚀 Quick Start
 
-1. **Install** — drop `Mineplus.jar` into `plugins/` and restart. Paper/Spigot 1.21+, Java 21. See [install](docs/install.md).
+1. **Install** — drop `Mineplus.jar` into `plugins/` and restart. Paper/Spigot 1.21–26.3, Java 21. See [install](docs/install.md).
 2. **Add a model** — export a model from Blockbench as `.bbmodel` into `plugins/Mineplus/models/`.
 3. **Define the machine** — drop a JSON file into `plugins/Mineplus/multiblocks/`:
 
@@ -97,7 +100,7 @@ Everything below is a **module feature**, built entirely outside the core with J
 | **Break it** | Your leftover TNT drops back out — nothing is ever silently destroyed |
 
 ▸ **Explore the code:** [`examples/mineplus-fun`](examples/mineplus-fun/README.md) — hook, GUI, ballistics, placement rotation, and the [module development guide](examples/mineplus-fun/DEVELOPMENT_PROMPT.md).
-▸ **More complete modules:** [`examples/mineplus-gun`](examples/mineplus-gun/README.md) — firearms, melee and reload animation on the Core's combat services; [`examples/mineplus-mobfun`](examples/mineplus-mobfun/README.md) — nine smart mobs, golem builders and pilgrim villagers on the Core's mob behavior engine.
+▸ **More complete modules:** [`examples/mineplus-gun`](examples/mineplus-gun/README.md) — firearms, melee and reload animation on the Core's combat services; [`examples/mineplus-machine`](examples/mineplus-machine/README.md) — machines, GUIs and processing on the infrastructure engine; [`examples/mineplus-mobfun`](examples/mineplus-mobfun/README.md) — smart mobs, golem builders, a necromancer raid and pilgrim villagers on the Core's mob behavior engine, plus the Evil Pig, Villager Soldier and Woodland Trickster custom-mob showcases.
 
 ---
 
@@ -125,6 +128,12 @@ The tiers stack: a JSON-defined machine can be driven by a Tier-3 module (see [`
 | `/mineplus model respawn [look\|uuid]` | `mineplus.admin.model` | Respawn an instance's rendering |
 | `/mineplus model setlevel <look\|uuid> <level>` | `mineplus.admin.model` | Force an instance's level |
 | `/mineplus model debugspawn <modelKey>` | `mineplus.admin.model` | Spawn a raw model on the looked-at face |
+| `/mineplus blocks <validate\|list\|info\|give\|place\|remove>` | `mineplus.admin.blocks` | Validate and drive `blocks/*.json` custom blocks |
+| `/mineplus pack <status\|audit\|verify\|recompile\|push>` | `mineplus.admin.pack` | Pack URL/SHA-1, asset audit, recompile, push to a player |
+| `/mineplus render <stats\|reset>` | `mineplus.admin.render` | Unified render-engine routing statistics |
+| `/mineplus mob <list\|spawn\|reload\|validate\|inspect\|anim\|bones\|pack\|cost>` | `mineplus.admin.mob` | Custom-mob definitions, rigs, animations and live cost |
+| `/mineplus collision <atlas\|fit>` | `mineplus.admin.collision` | Shape-atlas stats/dump/rebuild, fitter debug/report/bake |
+| `/mineplus perf` | `mineplus.admin.perf` | Runtime performance counters |
 
 ---
 
@@ -178,6 +187,12 @@ Java 21 is required. CI runs the same three commands on every push.
 | [**Install**](docs/install.md) | Requirements, folder layout, resource pack, update, uninstall |
 | [**Quick Start**](docs/quickstart.md) | One visible, collidable machine in five minutes |
 | [**Concepts**](docs/concepts.md) | Model vs definition vs instance, render axes, persistence, budgets |
+| [**Model Authoring**](docs/model-authoring.md) | Blockbench exports — shapes, textures, UVs, animations, pack vs virtual |
+| [**Resource Pack System**](docs/pack-system.md) | The pack axis end to end: compilation, delivery, render modes, `PackApi`, limitations |
+| [**Custom Mobs**](docs/custom-mobs.md) | Identity, the two minds, per-part display rigs, animation clips, cost controls |
+| [**Custom Blocks**](docs/design/2026-11-26-custom-block-system-design.md) | The `blocks/*.json` layer: collision contract, breaking, events, persistence |
+| [**Shape Atlas & Collision**](docs/collision/README.md) | Atlas, occupancy sources, hybrid fitter, backends, `/mineplus collision` tools |
+| [**Version Compatibility**](docs/version-compatibility.md) | Every supported 1.21–26.3 release and exactly what was checked on each |
 | [**Configuration Reference**](docs/config-reference.md) | Multiblock & recipe JSON schemas, `settings.mp.yml`, model meta overrides, the complete texture-name catalog, Blockbench authoring guide |
 | [**Developer API**](docs/developer-api.md) | The three API tiers, hooks, timed processes, auto-linking, runtime internals, plus the toolkit subsystems (research, minigames, messaging, grids, bosses, hot reload, asset pipeline) |
 | [**Extension Workflows**](docs/extension-workflows.md) | Step-by-step paths for JSON-only servers, basic add-ons, and full framework modules |
@@ -207,6 +222,10 @@ MineplusPlugin
 - **Persistence** — state lives in `plugins/Mineplus/infrastructure.db` behind a HikariCP-pooled connection. Gameplay actions stage snapshots in memory; a background task flushes ~once per second and synchronously on shutdown/reload. After a hard crash, at most ~1 second of changes roll back.
 - **Chunk awareness** — instances in unloaded chunks are fully skipped (no ticks, hooks, renders, or process advancement) and resume on chunk load — vanilla tile-entity parity.
 - **Ghost cleanup** — orphaned `BlockDisplay` entities from crashes are detected and cleaned on chunk load.
+- **Two render axes, one choke point** — every multiblock level declares `renderBackend: virtual | pack | virtual+pack`. `ModelRenderingManager` routes visuals and collision through the chosen backend (`VirtualBlockManager`, `PackModelRenderer`, `PackBlockRenderer`), and a pack-unavailable or declined level degrades to the virtual axis in that one place — never scattered fallbacks.
+- **Custom content registers, it does not fork** — `PackApi` (items, blocks, assets), `CustomMobApi` (vanilla-base mobs, rigs, minds), the `blocks/*.json` registry and `MobBehaviorApi` all extend existing seams; the identity is always PDC on ordinary vanilla content, so persistence, chunk restore and recognition work unchanged.
+- **Bounded by construction** — budgets live in one place per axis: texel plate ceilings per face/instance, `BALLISTICS.MAX_ACTIVE_ROUNDS`, `PARTICLE_FX` per-tick caps, `MOB_BEHAVIOR` run budgets and `CUSTOM_MOBS` render-distance/cadence limits. Over budget degrades (instant trace, fewer plates, released rig) instead of queueing.
+- **Tested, offline** — plain-Java test runners under `check` cover model golden imports, doc links and `/mineplus` commands, import layering, the collision atlas, mob pipelines, pack compilation and the SDK; CI runs the identical three commands on every push.
 
 ---
 
