@@ -6,9 +6,9 @@ import com.mineplus.infrastructure.mob.pipeline.MobPipelineHandle;
 import java.util.ArrayList;
 import java.util.EnumSet;
 import java.util.List;
-import java.util.Random;
 import java.util.Set;
 import java.util.function.Predicate;
+import java.util.random.RandomGenerator;
 import org.bukkit.Chunk;
 import org.bukkit.Location;
 import org.bukkit.Material;
@@ -40,7 +40,7 @@ public final class BehaviorContext {
     private World world;
     private Block footBlock;
     private Block groundBlock;
-    private Random random;
+    private RandomGenerator random;
     private BehaviorContext.EditRunGuard editGuard;
     /** The id of the action being evaluated — the namespace scenario state is keyed under. */
     private String actionId;
@@ -52,7 +52,7 @@ public final class BehaviorContext {
     }
 
     /** Binds the context to one entity evaluation. Package-private; engine-owned. */
-    void refresh(LivingEntity entity, Random random, BehaviorContext.EditRunGuard editGuard) {
+    void refresh(LivingEntity entity, RandomGenerator random, BehaviorContext.EditRunGuard editGuard) {
         this.entity = entity;
         this.world = entity.getWorld();
         this.footBlock = entity.getLocation().getBlock();
@@ -119,7 +119,7 @@ public final class BehaviorContext {
     }
 
     /** Shared per-run random source; callers must not retain it. */
-    public Random random() {
+    public RandomGenerator random() {
         return random;
     }
 

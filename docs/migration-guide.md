@@ -1,6 +1,6 @@
 # 🔁 Migration Guide — Unified Rendering Engine
 
-> **Navigate:** [Docs Home](README.md) • [Configuration Reference](config-reference.md) • [Developer API](developer-api.md) • [Resource Pack System](pack-system.md) • [Changelog](../CHANGELOG.md)
+> **Navigate:** [Docs Home](index.md) • [Configuration Reference](config-reference.md) • [Developer API](developer-api.md) • [Resource Pack System](pack-system.md) • [Changelog](../CHANGELOG.md)
 
 ## New edition - Minecraft 1.21 -> 26.3 compatibility rewrite (2026-11)
 

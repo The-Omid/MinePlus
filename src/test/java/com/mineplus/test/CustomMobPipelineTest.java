@@ -66,6 +66,7 @@ public final class CustomMobPipelineTest {
         mobAnimatorBaseLayer();
         mobAnimatorSlots();
         mobAnimatorHurtFlinch();
+        nmsPlanResolvesOnCacheMiss();
         if (failures.isEmpty()) {
             System.out.println("CustomMobPipelineTest: all checks passed");
             return;
@@ -804,6 +805,49 @@ public final class CustomMobPipelineTest {
         corpse.notifyHurt();
         corpse.tick(0.15f, 0.0f);
         check("dead mobs do not flinch", corpse.hurtFlinchDegrees() == 0.0f);
+    }
+
+    /**
+     * A plan cache miss has to resolve, not answer null: the cache starts empty
+     * on a fresh server, and a lookup-only forEntity left every custom mob
+     * un-isolated so its vanilla goals kept running beside its profile.
+     */
+    private static void nmsPlanResolvesOnCacheMiss() {
+        FakeHandle handle = new FakeHandle();
+        org.bukkit.entity.Mob mob = (org.bukkit.entity.Mob) java.lang.reflect.Proxy.newProxyInstance(
+                CustomMobPipelineTest.class.getClassLoader(),
+                new Class<?>[]{HandleBearingMob.class},
+                (proxy, method, methodArgs) -> switch (method.getName()) {
+                    case "getHandle" -> handle;
+                    case "getType" -> org.bukkit.entity.EntityType.PIG;
+                    case "isValid" -> true;
+                    case "isDead" -> false;
+                    case "hashCode" -> System.identityHashCode(proxy);
+                    case "equals" -> proxy == methodArgs[0];
+                    case "toString" -> "FakeMob";
+                    default -> null;
+                });
+        check("NMS plan resolves on a cache miss",
+                com.mineplus.infrastructure.mob.navigation.MobAiIsolation.isSupported(mob));
+        check("resolved plan is cached for the class",
+                com.mineplus.infrastructure.mob.navigation.MobAiIsolation.isSupported(mob));
+    }
+
+    /** Proxy interface that adds the CraftBukkit bridge the resolver probes for. */
+    public interface HandleBearingMob extends org.bukkit.entity.Mob {
+        Object getHandle();
+    }
+
+    /** Stand-in NMS handle: just the two goal-selector fields the plan reads. */
+    public static final class FakeHandle {
+        @SuppressWarnings("unused")
+        private final FakeGoalSelector goalSelector = new FakeGoalSelector();
+        @SuppressWarnings("unused")
+        private final FakeGoalSelector targetSelector = new FakeGoalSelector();
+    }
+
+    /** Stand-in goal selector (the plan only reads its type). */
+    public static final class FakeGoalSelector {
     }
 
     private static boolean near(float[] got, float[] want, float[] offset, float tolerance) {

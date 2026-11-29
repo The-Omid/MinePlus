@@ -1,0 +1,43 @@
+name: release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+
+      - name: Verify locked libs
+        run: ./gradlew verifyLibs --offline
+
+      - name: Check
+        run: ./gradlew check --offline
+
+      - name: Build jar and checksum
+        run: |
+          ./gradlew jar --offline
+          jar=$(ls build/libs/mineplus-*.jar | grep -v -- '-sources' | head -n 1)
+          sha256sum "$jar" > "$jar.sha256"
+          cat "$jar.sha256"
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            build/libs/mineplus-*.jar
+            build/libs/mineplus-*.jar.sha256
+          generate_release_notes: true
+          fail_on_unmatched_files: true

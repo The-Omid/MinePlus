@@ -1,0 +1,22 @@
+# libs/dependencies.lock - every jar this build compiles against.
+# format: <file> <sha256> <source>
+#   source is https://... to download, or 'manual:<coordinates>' when the
+#   artifact has no reliable public download (SpigotMC/Codemc builds).
+# Update a checksum only together with the jar and a reviewed build.
+
+adventure-api-4.17.0.jar	15c8c2eb1a69d8b1bc914f554353da8ee7cf074c05c8074da9898aee5c70d0d8	https://repo.maven.apache.org/maven2/net/kyori/adventure-api/4.17.0/adventure-api-4.17.0.jar
+adventure-key-4.17.0.jar	8e5cf570612d6ccedf943ac1716a449de2dd5a90207b7de6f73c0236935b766e	https://repo.maven.apache.org/maven2/net/kyori/adventure-key/4.17.0/adventure-key-4.17.0.jar
+adventure-text-minimessage-4.17.0.jar	8372a9e9bc0c0ae21d60e6ce6e284a81c6c96d1ec398f808825015c6f60252f5	https://repo.maven.apache.org/maven2/net/kyori/adventure-text-minimessage/4.17.0/adventure-text-minimessage-4.17.0.jar
+adventure-platform-api-4.3.0.jar	ec604628c2b7c165ea74c1fcb3a2d0f03359c2c77a14960e3a0bc2e379670ac2	https://repo.maven.apache.org/maven2/net/kyori/adventure-platform-api/4.3.0/adventure-platform-api-4.3.0.jar
+bungeecord-chat-1.20.jar	5ea54c6a429331cc535f0bf912ce2aa1853b2f35e68e35d1ff3ef5e226e90596	manual:net.md-5:bungeecord-chat (local build differs from Central 1.20-R0.1)
+examination-api-1.3.0.jar	c9237ffecb05428f6eff86216246ac70ce0b47b04c08ea7ca35020fde57f8492	manual:me.despical:examination-api:1.3.0
+fastutil-8.5.14.jar	a242589eef95f377922b5816f3a46c6f2a8efb90e3709e3515b778bb7f76e5a4	https://repo.maven.apache.org/maven2/it/unimi/dsi/fastutil/8.5.14/fastutil-8.5.14.jar
+gson-2.13.2.jar	dd0ce1b55a3ed2080cb70f9c655850cda86c206862310009dcb5e5c95265a5e0	https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar
+guava.jar	f4d85c3e4d411694337cb873abea09b242b664bb013320be6105327c45991537	https://repo.maven.apache.org/maven2/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar
+HikariCP-5.1.0.jar	a47a6ee62379694ee52c30036f0931b72f9aee2a801d590341ed82bd839e2134	https://repo.maven.apache.org/maven2/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar
+item-nbt-api-plugin-2.15.6.jar	96daa63d264cf95c2790cb1c57262cd4b91f0b71b55ab9a39972b61d8340fc1c	manual:de.tr7zw:item-nbt-api-plugin:2.15.6
+joml-1.10.8.jar	bf19510145178df82cd3bd37edd514c13f411531ec5545299fd3abcbc98fe7c2	https://repo.maven.apache.org/maven2/org/joml/joml/1.10.8/joml-1.10.8.jar
+slf4j-api-2.0.13.jar	e7c2a48e8515ba1f49fa637d57b4e2f590b3f5bd97407ac699c3aa5efb1204a9	https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar
+slf4j-simple-2.0.13.jar	3153fe1d689cffb94f1530b58470c306685ba68844de8857116e3b6ebb81d9f7	https://repo.maven.apache.org/maven2/org/slf4j/slf4j-simple/2.0.13/slf4j-simple-2.0.13.jar
+spigot-api-1.21.1.jar	3043a3670b3d9cd93adbf9c04d6156fe68fbef0d7a06ed5c120c02c3633b88df	manual:org.spigotmc:spigot-api:1.21.1-R0.1-SNAPSHOT (hub.spigotmc.org, BuildTools output)
+sqlite-jdbc-3.45.1.0.jar	f5f5404fa5a60f9e0b15e7bea2ea2d137e255f01babd0bfcb9dafcd2e3bf9cd2	https://repo.maven.apache.org/maven2/org/xerial/sqlite-jdbc/3.45.1.0/sqlite-jdbc-3.45.1.0.jar

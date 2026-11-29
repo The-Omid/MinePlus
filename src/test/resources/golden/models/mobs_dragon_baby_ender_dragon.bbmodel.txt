@@ -1,0 +1,354 @@
+model baby_ender_dragon
+format modded_entity
+itemParent null
+resolution 64x64
+textures 1
+  texture 0 = baby_ender_dragon
+embedded 1
+  embedded baby_ender_dragon declared=baby_ender_dragon size=64x64 bytes=1352
+display 0
+anchors 0
+bones 10
+  bone 0 root uuid=745af080-4e32-4585-5c3d-5e216306852a parent=-1 pivot=(0.0,0.0,0.0) children=[]
+  bone 1 body uuid=f04ca30f-7203-a433-fe71-93a9bbdcef87 parent=-1 pivot=(0.0,4.0,0.0) children=[2, 3, 6, 7, 8, 9]
+  bone 2 head uuid=3037bd6f-a761-d175-b3ee-846b0d25e515 parent=1 pivot=(0.0,9.0,-1.0) children=[]
+  bone 3 tail_1 uuid=6efb2aad-5dfa-07b1-ab01-4a1345e8073d parent=1 pivot=(0.0,6.0,3.0) children=[4]
+  bone 4 tail_2 uuid=2f1b0212-bd39-25be-ed37-88043d7e635f parent=3 pivot=(0.0,7.0,6.0) children=[5]
+  bone 5 tail_3 uuid=f376ceff-2f14-bb40-6ed6-1d2a58ae2d97 parent=4 pivot=(0.0,7.0,9.0) children=[]
+  bone 6 wing_left uuid=75efcc7e-7c73-ad5e-5206-45f3e0256d4a parent=1 pivot=(3.0,9.0,0.0) children=[]
+  bone 7 wing_right uuid=33481d63-a6e5-8569-7d93-eca84056e6bf parent=1 pivot=(-3.0,9.0,0.0) children=[]
+  bone 8 legs_front uuid=cb94c319-6767-dd5e-6631-c5dd19405335 parent=1 pivot=(0.0,4.0,0.0) children=[]
+  bone 9 legs_back uuid=daa326c8-3440-81e9-c91e-f5b2e85986bc parent=1 pivot=(0.0,4.0,2.0) children=[]
+cubes 18
+  cube head bone=2 trans=(-0.25,0.5625,-0.3125) left=(0.0,0.0,0.0,1.0) scale=(0.5,0.375,0.375) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(-4.0,9.0,-5.0) to=(4.0,15.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=22.0,0.0,14.0,6.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=0.0,6.0,6.0,12.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=6.0,6.0,14.0,12.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=20.0,6.0,28.0,12.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=14.0,6.0,6.0,0.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=14.0,6.0,20.0,12.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube snout bone=2 trans=(-0.125,0.5625,-0.4375) left=(0.0,0.0,0.0,1.0) scale=(0.25,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(-2.0,9.0,-7.0) to=(2.0,11.0,-5.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=10.0,27.0,6.0,29.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=0.0,29.0,2.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=2.0,29.0,6.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=8.0,29.0,12.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=6.0,29.0,2.0,27.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=6.0,29.0,8.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube horn_left bone=2 trans=(0.12629259,0.92215204,-0.061891764) left=(0.068474844,0.013310162,0.19034418,0.979236) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(2.0,15.0,-1.0) to=(4.0,17.0,1.0) origin=(3.0,15.0,0.0) rotation=(8.0,0.0,22.0) rescale=false
+    face DOWN uv=18.0,27.0,16.0,29.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=12.0,29.0,14.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=14.0,29.0,16.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=18.0,29.0,20.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=16.0,29.0,14.0,27.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=16.0,29.0,18.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube horn_right bone=2 trans=(-0.24219057,0.96897787,-0.061891764) left=(0.068474844,-0.013310162,-0.19034418,0.979236) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(-4.0,15.0,-1.0) to=(-2.0,17.0,1.0) origin=(-3.0,15.0,0.0) rotation=(8.0,0.0,-22.0) rescale=false
+    face DOWN uv=18.0,27.0,16.0,29.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=12.0,29.0,14.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=14.0,29.0,16.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=18.0,29.0,20.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=16.0,29.0,14.0,27.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=16.0,29.0,18.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube frill_left bone=2 trans=(0.27542102,0.7554034,-0.12500001) left=(0.0,0.0,0.20791169,0.97814757) scale=(0.06250001,0.12500001,0.18750003) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(4.0,12.0,-2.0) to=(5.0,14.0,1.0) origin=(4.0,13.0,0.0) rotation=(0.0,0.0,24.0) rescale=false
+    face DOWN uv=45.0,18.0,44.0,21.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=40.0,21.0,43.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=43.0,21.0,44.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=47.0,21.0,48.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=44.0,21.0,43.0,18.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=44.0,21.0,47.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube frill_right bone=2 trans=(-0.3325176,0.7808244,-0.12500001) left=(0.0,0.0,-0.20791169,0.97814757) scale=(0.06250001,0.12500001,0.18750003) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(-5.0,12.0,-2.0) to=(-4.0,14.0,1.0) origin=(-4.0,13.0,0.0) rotation=(0.0,0.0,-24.0) rescale=false
+    face DOWN uv=45.0,18.0,44.0,21.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=40.0,21.0,43.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=43.0,21.0,44.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=47.0,21.0,48.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=44.0,21.0,43.0,18.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=44.0,21.0,47.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube body bone=1 trans=(-0.1875,0.25,-0.125) left=(0.0,0.0,0.0,1.0) scale=(0.375,0.3125,0.3125) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(-3.0,4.0,-2.0) to=(3.0,9.0,3.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=45.0,0.0,39.0,5.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=28.0,5.0,33.0,10.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=33.0,5.0,39.0,10.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=44.0,5.0,50.0,10.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=39.0,5.0,33.0,0.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=39.0,5.0,44.0,10.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube tail_1 bone=3 trans=(-0.125,0.31265226,0.18314022) left=(0.034899496,0.0,0.0,0.99939084) scale=(0.25,0.1875,0.1875) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    face DOWN uv=27.0,18.0,23.0,21.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=16.0,21.0,19.0,24.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=19.0,21.0,23.0,24.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=26.0,21.0,30.0,24.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=23.0,21.0,19.0,18.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=23.0,21.0,26.0,24.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube tail_2 bone=4 trans=(-0.0625,0.3625379,0.3691259) left=(0.0784591,0.0,0.0,0.99691737) scale=(0.125,0.125,0.1875) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    face DOWN uv=37.0,18.0,35.0,21.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=30.0,21.0,33.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=33.0,21.0,35.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=38.0,21.0,40.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=35.0,21.0,33.0,18.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=35.0,21.0,38.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube tail_3 bone=5 trans=(-0.062499996,0.39493704,0.56409466) left=(0.13917309,0.0,0.0,0.9902681) scale=(0.12499999,0.06250001,0.12500001) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    face DOWN uv=26.0,27.0,24.0,29.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=20.0,29.0,22.0,30.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=22.0,29.0,24.0,30.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=26.0,29.0,28.0,30.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=24.0,29.0,22.0,27.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=24.0,29.0,26.0,30.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube wing_base_left bone=6 trans=(0.26580578,0.6006923,-0.10927398) left=(0.023513785,-0.1018494,0.22371876,0.96903235) scale=(0.25,0.0625,0.25000003) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    face DOWN uv=12.0,18.0,8.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=0.0,22.0,4.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=4.0,22.0,8.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=12.0,22.0,16.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=8.0,22.0,4.0,18.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=8.0,22.0,12.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube wing_base_right bone=7 trans=(-0.48559412,0.7078902,-0.057296053) left=(0.023513785,0.1018494,-0.22371876,0.96903235) scale=(0.25,0.0625,0.25000003) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    face DOWN uv=12.0,18.0,8.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=0.0,22.0,4.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=4.0,22.0,8.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=12.0,22.0,16.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=8.0,22.0,4.0,18.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=8.0,22.0,12.0,23.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube wing_tip_left bone=6 trans=(0.47391474,0.70219386,0.0038381815) left=(0.023513788,-0.1018494,0.22371876,0.96903235) scale=(0.125,0.0625,0.18750001) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    face DOWN uv=55.0,18.0,53.0,21.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=48.0,21.0,51.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=51.0,21.0,53.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=56.0,21.0,58.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=53.0,21.0,51.0,18.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=53.0,21.0,56.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube wing_tip_right bone=7 trans=(-0.5838089,0.7557928,0.029827148) left=(0.023513788,0.1018494,-0.22371876,0.96903235) scale=(0.125,0.0625,0.18750001) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    face DOWN uv=55.0,18.0,53.0,21.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=48.0,21.0,51.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=51.0,21.0,53.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=56.0,21.0,58.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=53.0,21.0,51.0,18.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=53.0,21.0,56.0,22.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube legs_front_left bone=8 trans=(0.0625,0.125,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(1.0,2.0,-1.0) to=(3.0,4.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=18.0,27.0,16.0,29.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=12.0,29.0,14.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=14.0,29.0,16.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=18.0,29.0,20.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=16.0,29.0,14.0,27.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=16.0,29.0,18.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube legs_front_right bone=8 trans=(-0.1875,0.125,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(-3.0,2.0,-1.0) to=(-1.0,4.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=18.0,27.0,16.0,29.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=12.0,29.0,14.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=14.0,29.0,16.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=18.0,29.0,20.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=16.0,29.0,14.0,27.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=16.0,29.0,18.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube legs_back_left bone=9 trans=(0.0625,0.125,0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(1.0,2.0,1.0) to=(3.0,4.0,3.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=18.0,27.0,16.0,29.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=12.0,29.0,14.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=14.0,29.0,16.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=18.0,29.0,20.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=16.0,29.0,14.0,27.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=16.0,29.0,18.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+  cube legs_back_right bone=9 trans=(-0.1875,0.125,0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_ender_dragon light=0
+    geometry from=(-3.0,2.0,1.0) to=(-1.0,4.0,3.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=18.0,27.0,16.0,29.0 rot=0 ref=0 tex=baby_ender_dragon
+    face EAST uv=12.0,29.0,14.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face NORTH uv=14.0,29.0,16.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face SOUTH uv=18.0,29.0,20.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+    face UP uv=16.0,29.0,14.0,27.0 rot=0 ref=0 tex=baby_ender_dragon
+    face WEST uv=16.0,29.0,18.0,31.0 rot=0 ref=0 tex=baby_ender_dragon
+animations 4
+  anim animation.fly loop=LOOP length=1.2
+    animator body
+      rotation t=0.0 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.3 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.7 value=-6.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-8.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.4,0.0 interp=LINEAR
+      position t=0.3 value=0.0,0.7,0.0 interp=LINEAR
+      position t=0.7 value=0.0,0.2,0.0 interp=LINEAR
+      position t=1.2 value=0.0,0.4,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=4.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=6.0,0.0,0.0 interp=LINEAR
+    animator legs_back
+      rotation t=0.0 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=-7.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-10.0,0.0,0.0 interp=LINEAR
+    animator legs_front
+      rotation t=0.0 value=-14.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=-11.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-14.0,0.0,0.0 interp=LINEAR
+    animator tail_1
+      rotation t=0.0 value=-6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=-4.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-6.0,0.0,0.0 interp=LINEAR
+    animator tail_2
+      rotation t=0.0 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=-5.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-8.0,0.0,0.0 interp=LINEAR
+    animator tail_3
+      rotation t=0.0 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=-6.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-10.0,0.0,0.0 interp=LINEAR
+    animator wing_left
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.3 value=0.0,0.0,24.0 interp=LINEAR
+      rotation t=0.7 value=0.0,0.0,-14.0 interp=LINEAR
+      rotation t=1.2 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_right
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.3 value=0.0,0.0,-24.0 interp=LINEAR
+      rotation t=0.7 value=0.0,0.0,14.0 interp=LINEAR
+      rotation t=1.2 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.hop loop=ONCE length=0.85
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.22 value=10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.34 value=-12.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-4.0,0.0,0.0 interp=LINEAR
+      rotation t=0.68 value=6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.22 value=0.0,-0.6,0.0 interp=LINEAR
+      position t=0.34 value=0.0,1.2,0.0 interp=LINEAR
+      position t=0.5 value=0.0,0.5,0.0 interp=LINEAR
+      position t=0.68 value=0.0,-0.3,0.0 interp=LINEAR
+      position t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.22 value=8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.34 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-4.0,0.0,2.0 interp=LINEAR
+      rotation t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+    animator legs_back
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.22 value=-12.0,0.0,0.0 interp=LINEAR
+      rotation t=0.34 value=16.0,0.0,0.0 interp=LINEAR
+      rotation t=0.68 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+    animator legs_front
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.22 value=12.0,0.0,0.0 interp=LINEAR
+      rotation t=0.34 value=-18.0,0.0,0.0 interp=LINEAR
+      rotation t=0.68 value=8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_1
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.22 value=4.0,0.0,0.0 interp=LINEAR
+      rotation t=0.34 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_2
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.22 value=5.0,0.0,0.0 interp=LINEAR
+      rotation t=0.34 value=-12.0,0.0,0.0 interp=LINEAR
+      rotation t=0.55 value=-7.0,0.0,0.0 interp=LINEAR
+      rotation t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_3
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.22 value=6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.34 value=-14.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_left
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.22 value=0.0,0.0,-8.0 interp=LINEAR
+      rotation t=0.34 value=0.0,0.0,20.0 interp=LINEAR
+      rotation t=0.5 value=0.0,0.0,10.0 interp=LINEAR
+      rotation t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_right
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.22 value=0.0,0.0,8.0 interp=LINEAR
+      rotation t=0.34 value=0.0,0.0,-20.0 interp=LINEAR
+      rotation t=0.5 value=0.0,0.0,-10.0 interp=LINEAR
+      rotation t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.idle loop=LOOP length=4.0
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-1.5,0.0,0.0 interp=LINEAR
+      rotation t=2.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.0 value=1.5,0.0,0.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=1.0 value=0.0,0.35,0.0 interp=LINEAR
+      position t=2.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=3.0 value=0.0,0.35,0.0 interp=LINEAR
+      position t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.3 value=-1.0,5.0,1.0 interp=LINEAR
+      rotation t=2.1 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.2 value=-1.0,-6.0,-1.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator legs_back
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=2.0 value=-3.0,0.0,0.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator legs_front
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=2.0 value=3.0,0.0,0.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_1
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.25 value=1.0,6.0,0.0 interp=LINEAR
+      rotation t=2.5 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.75 value=-1.0,-6.0,0.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_2
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.6 value=1.0,8.0,0.0 interp=LINEAR
+      rotation t=2.9 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_3
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.9 value=1.5,10.0,0.0 interp=LINEAR
+      rotation t=3.2 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_left
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,9.0 interp=LINEAR
+      rotation t=2.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.0 value=0.0,0.0,-7.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_right
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,-9.0 interp=LINEAR
+      rotation t=2.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.0 value=0.0,0.0,7.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.look loop=LOOP length=3.0
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.7 value=0.0,4.0,0.0 interp=LINEAR
+      rotation t=1.85 value=0.0,-3.0,0.0 interp=LINEAR
+      rotation t=3.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-2.0,14.0,2.0 interp=LINEAR
+      rotation t=0.9 value=-2.0,14.0,2.0 interp=LINEAR
+      rotation t=1.6 value=-1.0,-12.0,-2.0 interp=LINEAR
+      rotation t=2.1 value=-1.0,-12.0,-2.0 interp=LINEAR
+      rotation t=2.7 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_1
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=0.0,-5.0,0.0 interp=LINEAR
+      rotation t=2.1 value=0.0,4.0,0.0 interp=LINEAR
+      rotation t=3.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_2
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=0.0,-7.0,0.0 interp=LINEAR
+      rotation t=2.4 value=0.0,6.0,0.0 interp=LINEAR
+      rotation t=3.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_left
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,5.0 interp=LINEAR
+      rotation t=2.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_right
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,-5.0 interp=LINEAR
+      rotation t=2.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.0 value=0.0,0.0,0.0 interp=LINEAR

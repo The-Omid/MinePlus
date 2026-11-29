@@ -1,6 +1,6 @@
 # 🧩 Developer API
 
-> **Navigate:** [Docs Home](README.md) • [Configuration Reference](config-reference.md) • [Extension Workflows](extension-workflows.md) • [Examples](../examples/README.md)
+> **Navigate:** [Docs Home](index.md) • [Configuration Reference](config-reference.md) • [Extension Workflows](extension-workflows.md) • [Examples](../examples/README.md)
 
 Mineplus exposes three usage tiers. They stack: a machine defined through JSON (Tier 1) can be placed by a basic add-on (Tier 2) and driven by full framework code (Tier 3) — all at once.
 

@@ -72,7 +72,22 @@ public final class MobAnimator {
     private final Map<String, BonePose> poses = new HashMap<>();
     private final List<String> legBones;
     private final List<String> armBones;
-    private final java.util.Random ambientRoll = new java.util.Random();
+    private static final long AMBIENT_SEED_SALT = 0x9E3779B97F4A7C15L;
+
+    private final java.util.SplittableRandom ambientRoll;
+
+    /**
+     * Deterministic per-instance ambient seed: one mob always rolls the same
+     * countdown for a given clip set, while two mobs sharing that clip set
+     * never idle in lockstep.
+     */
+    private static long ambientSeed(Map<String, ModelAnimation> animations, long instanceSeed) {
+        long seed = 0x5DEECE66DL ^ instanceSeed;
+        for (String name : new java.util.TreeSet<>(animations.keySet())) {
+            seed = seed * AMBIENT_SEED_SALT + name.hashCode();
+        }
+        return seed;
+    }
 
     private ModelAnimation idleClip;
     private ModelAnimation walkClip;
@@ -116,7 +131,21 @@ public final class MobAnimator {
      */
     public MobAnimator(Map<String, ModelAnimation> animations, Map<String, String> aliases,
                        List<String> legBones, List<String> armBones) {
+        this(animations, aliases, legBones, armBones, 0L);
+    }
+
+    /**
+     * @param animations   every clip of the model, keyed by lower-case name
+     * @param aliases      the definition's {@code state → clip name} overrides
+     * @param legBones     bone names recognized as legs (for procedural swing)
+     * @param armBones     bone names recognized as arms (for procedural swing)
+     * @param instanceSeed a per-mob seed (its entity UUID) so two mobs of one
+     *                     type do not roll the same ambient countdown
+     */
+    public MobAnimator(Map<String, ModelAnimation> animations, Map<String, String> aliases,
+                       List<String> legBones, List<String> armBones, long instanceSeed) {
         this.animations = animations;
+        this.ambientRoll = new java.util.SplittableRandom(ambientSeed(animations, instanceSeed));
         this.aliases = aliases == null ? Map.of() : aliases;
         this.legBones = legBones;
         this.armBones = armBones;

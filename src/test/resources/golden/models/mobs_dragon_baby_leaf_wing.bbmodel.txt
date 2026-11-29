@@ -1,0 +1,362 @@
+model baby_leaf_wing
+format modded_entity
+itemParent null
+resolution 64x64
+textures 1
+  texture 0 = baby_leaf_wing
+embedded 1
+  embedded baby_leaf_wing declared=baby_leaf_wing size=64x64 bytes=1393
+display 0
+anchors 0
+bones 10
+  bone 0 root uuid=45490f99-351c-eb88-0751-c3afcd706b1d parent=-1 pivot=(0.0,0.0,0.0) children=[]
+  bone 1 body uuid=41941174-cf37-d15b-414b-d31c18834fe8 parent=-1 pivot=(0.0,4.0,0.0) children=[2, 3, 6, 7, 8, 9]
+  bone 2 head uuid=6d02a935-ce2d-0ccc-4629-65f326fb7c29 parent=1 pivot=(0.0,9.0,-1.0) children=[]
+  bone 3 tail_1 uuid=0861302d-0a17-b68c-4f28-1ceb5fda00fd parent=1 pivot=(0.0,6.0,3.0) children=[4]
+  bone 4 tail_2 uuid=fb19c94d-967d-97b0-118b-0eb8c06dd19d parent=3 pivot=(0.0,7.0,6.0) children=[5]
+  bone 5 tail_3 uuid=2d5f8907-27b5-f2a9-fb83-03d969f1a788 parent=4 pivot=(0.0,7.0,9.0) children=[]
+  bone 6 wing_left uuid=da5efa71-a16e-99c7-f28d-c24a0cf90f5b parent=1 pivot=(3.0,9.0,0.0) children=[]
+  bone 7 wing_right uuid=287ed0e8-e31a-1116-ada3-871a39a36f09 parent=1 pivot=(-3.0,9.0,0.0) children=[]
+  bone 8 legs_front uuid=2e5b888a-041c-4879-b265-f6eeb2ba21c3 parent=1 pivot=(0.0,4.0,0.0) children=[]
+  bone 9 legs_back uuid=d8b0acfc-5f41-7c2d-3119-1bf2e4f9ff61 parent=1 pivot=(0.0,4.0,2.0) children=[]
+cubes 19
+  cube head bone=2 trans=(-0.25,0.5625,-0.25) left=(0.0,0.0,0.0,1.0) scale=(0.5,0.3125,0.3125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(-4.0,9.0,-4.0) to=(4.0,14.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=21.0,0.0,13.0,5.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=0.0,5.0,5.0,10.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=5.0,5.0,13.0,10.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=18.0,5.0,26.0,10.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=13.0,5.0,5.0,0.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=13.0,5.0,18.0,10.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube snout bone=2 trans=(-0.125,0.5625,-0.375) left=(0.0,0.0,0.0,1.0) scale=(0.25,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(-2.0,9.0,-6.0) to=(2.0,11.0,-4.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=10.0,26.0,6.0,28.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=0.0,28.0,2.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=2.0,28.0,6.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=8.0,28.0,12.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=6.0,28.0,2.0,26.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=6.0,28.0,8.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube branch_left bone=2 trans=(0.125,0.875,-0.0625) left=(0.0,0.0,0.12186936,0.99254614) scale=(0.062499996,0.18749999,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(2.0,14.0,-1.0) to=(3.0,17.0,1.0) origin=(2.0,14.0,0.0) rotation=(0.0,0.0,14.0) rescale=false
+    face DOWN uv=62.0,15.0,61.0,17.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=58.0,17.0,60.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=60.0,17.0,61.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=63.0,17.0,64.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=61.0,17.0,60.0,15.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=61.0,17.0,63.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube branch_right bone=2 trans=(-0.18564348,0.89012015,-0.0625) left=(0.0,0.0,-0.12186936,0.99254614) scale=(0.062499996,0.18749999,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(-3.0,14.0,-1.0) to=(-2.0,17.0,1.0) origin=(-2.0,14.0,0.0) rotation=(0.0,0.0,-14.0) rescale=false
+    face DOWN uv=62.0,15.0,61.0,17.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=58.0,17.0,60.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=60.0,17.0,61.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=63.0,17.0,64.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=61.0,17.0,60.0,15.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=61.0,17.0,63.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube flower_crown bone=2 trans=(-0.0625,0.875,-0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(-1.0,14.0,-3.0) to=(1.0,16.0,-1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=18.0,26.0,16.0,28.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=12.0,28.0,14.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=14.0,28.0,16.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=18.0,28.0,20.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=16.0,28.0,14.0,26.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=16.0,28.0,18.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube flower_left bone=2 trans=(0.125,0.8125,-0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(2.0,13.0,-3.0) to=(4.0,15.0,-1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=18.0,26.0,16.0,28.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=12.0,28.0,14.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=14.0,28.0,16.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=18.0,28.0,20.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=16.0,28.0,14.0,26.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=16.0,28.0,18.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube flower_right bone=2 trans=(-0.25,0.8125,-0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(-4.0,13.0,-3.0) to=(-2.0,15.0,-1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=18.0,26.0,16.0,28.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=12.0,28.0,14.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=14.0,28.0,16.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=18.0,28.0,20.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=16.0,28.0,14.0,26.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=16.0,28.0,18.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube body bone=1 trans=(-0.1875,0.25,-0.125) left=(0.0,0.0,0.0,1.0) scale=(0.375,0.3125,0.3125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(-3.0,4.0,-2.0) to=(3.0,9.0,3.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=43.0,0.0,37.0,5.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=26.0,5.0,31.0,10.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=31.0,5.0,37.0,10.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=42.0,5.0,48.0,10.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=37.0,5.0,31.0,0.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=37.0,5.0,42.0,10.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube tail_1 bone=3 trans=(-0.125,0.31253806,0.18531877) left=(0.017452406,0.0,0.0,0.9998477) scale=(0.25,0.125,0.1875) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    face DOWN uv=29.0,15.0,25.0,18.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=18.0,18.0,21.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=21.0,18.0,25.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=28.0,18.0,32.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=25.0,18.0,21.0,15.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=25.0,18.0,28.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube tail_2 bone=4 trans=(-0.0625,0.3687607,0.370534) left=(0.05233595,0.0,0.0,0.9986295) scale=(0.125,0.125,0.18750001) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    face DOWN uv=39.0,15.0,37.0,18.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=32.0,18.0,35.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=35.0,18.0,37.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=40.0,18.0,42.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=37.0,18.0,35.0,15.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=37.0,18.0,40.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube leaf_tip bone=5 trans=(-0.0625,0.4113192,0.56353986) left=(-0.03489949,0.0,0.0,0.99939084) scale=(0.125,0.1875,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    face DOWN uv=48.0,15.0,46.0,17.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=42.0,17.0,44.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=44.0,17.0,46.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=48.0,17.0,50.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=46.0,17.0,44.0,15.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=46.0,17.0,48.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube wing_base_left bone=6 trans=(0.26907986,0.5954604,-0.17697695) left=(0.013310164,-0.068474844,0.19034418,0.979236) scale=(0.25,0.0625,0.3125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    face DOWN uv=13.0,15.0,9.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=0.0,20.0,5.0,21.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=5.0,20.0,9.0,21.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=14.0,20.0,18.0,21.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=9.0,20.0,5.0,15.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=9.0,20.0,14.0,21.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube wing_base_right bone=7 trans=(-0.49862,0.68820065,-0.14218368) left=(0.013310164,0.068474844,-0.19034418,0.979236) scale=(0.25,0.0625,0.3125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    face DOWN uv=13.0,15.0,9.0,20.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=0.0,20.0,5.0,21.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=5.0,20.0,9.0,21.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=14.0,20.0,18.0,21.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=9.0,20.0,5.0,15.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=9.0,20.0,14.0,21.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube wing_tip_left bone=6 trans=(0.49055505,0.6849422,-0.08029193) left=(0.013310162,-0.068474844,0.19034418,0.979236) scale=(0.0625,0.0625,0.1875) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    face DOWN uv=55.0,15.0,54.0,18.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=50.0,18.0,53.0,19.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=53.0,18.0,54.0,19.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=57.0,18.0,58.0,19.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=54.0,18.0,53.0,15.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=54.0,18.0,57.0,19.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube wing_tip_right bone=7 trans=(-0.5479401,0.70812726,-0.07159361) left=(0.013310162,0.068474844,-0.19034418,0.979236) scale=(0.0625,0.0625,0.1875) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    face DOWN uv=55.0,15.0,54.0,18.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=50.0,18.0,53.0,19.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=53.0,18.0,54.0,19.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=57.0,18.0,58.0,19.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=54.0,18.0,53.0,15.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=54.0,18.0,57.0,19.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube legs_front_left bone=8 trans=(0.0625,0.125,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(1.0,2.0,-1.0) to=(3.0,4.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=26.0,26.0,24.0,28.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=20.0,28.0,22.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=22.0,28.0,24.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=26.0,28.0,28.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=24.0,28.0,22.0,26.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=24.0,28.0,26.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube legs_front_right bone=8 trans=(-0.1875,0.125,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(-3.0,2.0,-1.0) to=(-1.0,4.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=26.0,26.0,24.0,28.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=20.0,28.0,22.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=22.0,28.0,24.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=26.0,28.0,28.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=24.0,28.0,22.0,26.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=24.0,28.0,26.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube legs_back_left bone=9 trans=(0.0625,0.125,0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(1.0,2.0,1.0) to=(3.0,4.0,3.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=26.0,26.0,24.0,28.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=20.0,28.0,22.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=22.0,28.0,24.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=26.0,28.0,28.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=24.0,28.0,22.0,26.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=24.0,28.0,26.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+  cube legs_back_right bone=9 trans=(-0.1875,0.125,0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.125) right=(0.0,0.0,0.0,1.0) texture=baby_leaf_wing light=0
+    geometry from=(-3.0,2.0,1.0) to=(-1.0,4.0,3.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=26.0,26.0,24.0,28.0 rot=0 ref=0 tex=baby_leaf_wing
+    face EAST uv=20.0,28.0,22.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face NORTH uv=22.0,28.0,24.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face SOUTH uv=26.0,28.0,28.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+    face UP uv=24.0,28.0,22.0,26.0 rot=0 ref=0 tex=baby_leaf_wing
+    face WEST uv=24.0,28.0,26.0,30.0 rot=0 ref=0 tex=baby_leaf_wing
+animations 4
+  anim animation.fly loop=LOOP length=1.0
+    animator body
+      rotation t=0.0 value=-6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.25 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.58 value=-4.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-6.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.4,0.0 interp=LINEAR
+      position t=0.25 value=0.0,0.7,0.0 interp=LINEAR
+      position t=0.58 value=0.0,0.2,0.0 interp=LINEAR
+      position t=1.0 value=0.0,0.4,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=4.5,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=3.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=4.5,0.0,0.0 interp=LINEAR
+    animator legs_back
+      rotation t=0.0 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-7.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-10.0,0.0,0.0 interp=LINEAR
+    animator legs_front
+      rotation t=0.0 value=-14.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-11.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-14.0,0.0,0.0 interp=LINEAR
+    animator tail_1
+      rotation t=0.0 value=-5.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-3.25,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-5.0,0.0,0.0 interp=LINEAR
+    animator tail_2
+      rotation t=0.0 value=-6.5,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-4.225,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-6.5,0.0,0.0 interp=LINEAR
+    animator tail_3
+      rotation t=0.0 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-4.8,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-8.0,0.0,0.0 interp=LINEAR
+    animator wing_left
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.25 value=0.0,0.0,24.0 interp=LINEAR
+      rotation t=0.58 value=0.0,0.0,-16.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_right
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.25 value=0.0,0.0,-24.0 interp=LINEAR
+      rotation t=0.58 value=0.0,0.0,16.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.hop loop=ONCE length=0.8
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.208 value=10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.32 value=-12.0,0.0,0.0 interp=LINEAR
+      rotation t=0.472 value=-4.0,0.0,0.0 interp=LINEAR
+      rotation t=0.64 value=6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.208 value=0.0,-0.6,0.0 interp=LINEAR
+      position t=0.32 value=0.0,1.1,0.0 interp=LINEAR
+      position t=0.472 value=0.0,0.5,0.0 interp=LINEAR
+      position t=0.64 value=0.0,-0.3,0.0 interp=LINEAR
+      position t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.208 value=8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.32 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.472 value=-4.0,0.0,2.0 interp=LINEAR
+      rotation t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator legs_back
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.208 value=-12.0,0.0,0.0 interp=LINEAR
+      rotation t=0.32 value=16.0,0.0,0.0 interp=LINEAR
+      rotation t=0.64 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator legs_front
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.208 value=12.0,0.0,0.0 interp=LINEAR
+      rotation t=0.32 value=-18.0,0.0,0.0 interp=LINEAR
+      rotation t=0.64 value=8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_1
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.208 value=4.0,0.0,0.0 interp=LINEAR
+      rotation t=0.32 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.472 value=-6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_2
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.208 value=5.0,0.0,0.0 interp=LINEAR
+      rotation t=0.32 value=-12.0,0.0,0.0 interp=LINEAR
+      rotation t=0.52 value=-7.0,0.0,0.0 interp=LINEAR
+      rotation t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_3
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.208 value=6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.32 value=-14.0,0.0,0.0 interp=LINEAR
+      rotation t=0.56 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_left
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.208 value=0.0,0.0,-8.0 interp=LINEAR
+      rotation t=0.32 value=0.0,0.0,18.0 interp=LINEAR
+      rotation t=0.472 value=0.0,0.0,9.0 interp=LINEAR
+      rotation t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_right
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.208 value=0.0,0.0,8.0 interp=LINEAR
+      rotation t=0.32 value=0.0,0.0,-18.0 interp=LINEAR
+      rotation t=0.472 value=0.0,0.0,-9.0 interp=LINEAR
+      rotation t=0.8 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.idle loop=LOOP length=3.6
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=-1.3,0.0,0.0 interp=LINEAR
+      rotation t=1.8 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=2.7 value=1.3,0.0,0.0 interp=LINEAR
+      rotation t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.9 value=0.0,0.3,0.0 interp=LINEAR
+      position t=1.8 value=0.0,0.0,0.0 interp=LINEAR
+      position t=2.7 value=0.0,0.3,0.0 interp=LINEAR
+      position t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.188 value=-1.0,7.0,1.0 interp=LINEAR
+      rotation t=1.908 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=2.88 value=-1.0,-7.7,-1.0 interp=LINEAR
+      rotation t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+    animator legs_back
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.8 value=-3.0,0.0,0.0 interp=LINEAR
+      rotation t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+    animator legs_front
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.8 value=3.0,0.0,0.0 interp=LINEAR
+      rotation t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_1
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.116 value=1.0,6.0,0.0 interp=LINEAR
+      rotation t=2.232 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.348 value=-1.0,-6.0,0.0 interp=LINEAR
+      rotation t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_2
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.44 value=1.0,8.1,0.0 interp=LINEAR
+      rotation t=2.592 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_3
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.692 value=1.5,10.2,0.0 interp=LINEAR
+      rotation t=2.88 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_left
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=0.0,0.0,7.0 interp=LINEAR
+      rotation t=1.8 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=2.7 value=0.0,0.0,-5.0 interp=LINEAR
+      rotation t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_right
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=0.0,0.0,-7.0 interp=LINEAR
+      rotation t=1.8 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=2.7 value=0.0,0.0,5.0 interp=LINEAR
+      rotation t=3.6 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.look loop=LOOP length=2.8
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.644 value=0.0,4.5,0.0 interp=LINEAR
+      rotation t=1.736 value=0.0,-3.45,0.0 interp=LINEAR
+      rotation t=2.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.476 value=-2.0,15.0,2.0 interp=LINEAR
+      rotation t=0.84 value=-2.0,15.0,2.0 interp=LINEAR
+      rotation t=1.484 value=-1.0,-13.5,-2.0 interp=LINEAR
+      rotation t=1.96 value=-1.0,-13.5,-2.0 interp=LINEAR
+      rotation t=2.52 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=2.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_1
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.84 value=0.0,-6.0,0.0 interp=LINEAR
+      rotation t=1.96 value=0.0,4.8,0.0 interp=LINEAR
+      rotation t=2.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator tail_2
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.12 value=0.0,-7.2,0.0 interp=LINEAR
+      rotation t=2.24 value=0.0,6.0,0.0 interp=LINEAR
+      rotation t=2.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_left
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.93333 value=0.0,0.0,5.0 interp=LINEAR
+      rotation t=1.86667 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=2.8 value=0.0,0.0,0.0 interp=LINEAR
+    animator wing_right
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.93333 value=0.0,0.0,-5.0 interp=LINEAR
+      rotation t=1.86667 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=2.8 value=0.0,0.0,0.0 interp=LINEAR

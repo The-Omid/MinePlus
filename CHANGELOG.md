@@ -7,6 +7,37 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added: build, CI and test foundation
+
+- `libs/dependencies.lock` pins every compile jar by SHA-256 and source; 12 of
+  16 are byte-identical to Maven Central, four SpigotMC/Codemc builds are marked
+  `manual:` with coordinates. `./gradlew verifyLibs` checks the tree,
+  `./gradlew fetchLibs` re-downloads the URL-backed jars. `repositories {}` stays
+  empty, so the build remains offline by contract.
+- `.github/workflows/build.yml`: JDK 21, `verifyLibs`, `check`, jar + SHA-256,
+  artifacts; `.gitignore` now tracks `.github/workflows/`.
+- Plain-Java runners: `ImportRuleTest` (layer and import rules, report-only with
+  an `--enforce` switch), `ModelGoldenTest` (characterisation snapshots of every
+  `devtools/models` import), `DocLinkTest` (every relative doc link resolves and
+  every documented `/mineplus` subcommand exists).
+- Documentation restructured around `docs/index.md` with new
+  [install](docs/install.md), [quick start](docs/quickstart.md) and
+  [concepts](docs/concepts.md) pages; `model-authoring-guide.md` is now
+  `model-authoring.md`; README gained a build-from-source section.
+
+### Changed: scheduling and randomness
+
+- Direct `Bukkit.getScheduler()` calls go through `SchedulerCompat`; new
+  `runAsync` uses the Folia async scheduler when present.
+- `BehaviorContext` exposes `RandomGenerator`; ambient mob sounds and idle
+  animation rolls use deterministic, seeded `SplittableRandom` instead of shared
+  unseeded `Random`. Import-rule violations dropped from 210 to 204.
+
+### Fixed: repository hygiene
+
+- `dump.rdb` and `server.pid` are no longer tracked (ignored, still present
+  locally); `AGENTS.MD` renamed to `AGENTS.md`.
+
 ### Added: Shape Atlas + Hybrid Fitter (collision)
 
 - Pure-Java collision core under `com.mineplus.infrastructure.collision`: a

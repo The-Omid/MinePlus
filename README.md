@@ -65,7 +65,7 @@ What does that mean for your server?
 
 ## 🚀 Quick Start
 
-1. **Install** — drop `Mineplus.jar` into `plugins/` and restart. Paper/Spigot 1.21+, Java 21.
+1. **Install** — drop `Mineplus.jar` into `plugins/` and restart. Paper/Spigot 1.21+, Java 21. See [install](docs/install.md).
 2. **Add a model** — export a model from Blockbench as `.bbmodel` into `plugins/Mineplus/models/`.
 3. **Define the machine** — drop a JSON file into `plugins/Mineplus/multiblocks/`:
 
@@ -155,10 +155,29 @@ ADDITIONAL_DEBUG_LOGS: false
 
 ---
 
+## 🔨 Build from Source
+
+```bash
+./gradlew verifyLibs --offline   # every jar in libs/ is pinned by SHA-256
+./gradlew check --offline        # compile + the plain-Java test runners
+./gradlew jar --offline          # build/libs/mineplus-<version>.jar
+```
+
+The build is offline by contract: `repositories {}` is empty, so a missing jar
+fails instead of resolving a different artifact. `./gradlew fetchLibs`
+re-downloads the jars that have a public URL (see [`libs/README.md`](libs/README.md)).
+Java 21 is required. CI runs the same three commands on every push.
+
+---
+
 ## 📚 Documentation
 
 | Doc | What's inside |
 |---|---|
+| [**Docs Home**](docs/index.md) | Start here: install, quick start, concepts, then the task paths |
+| [**Install**](docs/install.md) | Requirements, folder layout, resource pack, update, uninstall |
+| [**Quick Start**](docs/quickstart.md) | One visible, collidable machine in five minutes |
+| [**Concepts**](docs/concepts.md) | Model vs definition vs instance, render axes, persistence, budgets |
 | [**Configuration Reference**](docs/config-reference.md) | Multiblock & recipe JSON schemas, `settings.mp.yml`, model meta overrides, the complete texture-name catalog, Blockbench authoring guide |
 | [**Developer API**](docs/developer-api.md) | The three API tiers, hooks, timed processes, auto-linking, runtime internals, plus the toolkit subsystems (research, minigames, messaging, grids, bosses, hot reload, asset pipeline) |
 | [**Extension Workflows**](docs/extension-workflows.md) | Step-by-step paths for JSON-only servers, basic add-ons, and full framework modules |

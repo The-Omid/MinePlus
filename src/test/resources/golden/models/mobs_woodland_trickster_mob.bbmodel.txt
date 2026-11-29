@@ -1,0 +1,356 @@
+model woodland_trickster_mob
+format modded_entity
+itemParent null
+resolution 64x64
+textures 1
+  texture 0 = woodland_trickster
+embedded 1
+  embedded woodland_trickster declared=woodland_trickster size=64x64 bytes=2240
+display 0
+anchors 0
+bones 9
+  bone 0 root uuid=7cec81d3-5ff4-a89f-1d5a-3aad836a95a6 parent=-1 pivot=(0.0,0.0,0.0) children=[]
+  bone 1 body uuid=8198da50-da75-216d-edea-0e5a4708220f parent=-1 pivot=(0.0,7.0,0.0) children=[2, 4, 5, 6]
+  bone 2 head uuid=06bca83e-2d45-fbf1-def8-284f67ce98e3 parent=1 pivot=(0.0,14.0,0.0) children=[3]
+  bone 3 hood uuid=aeea286d-471f-ae9c-15dd-366e7eb17b23 parent=2 pivot=(0.0,17.0,0.0) children=[]
+  bone 4 right_arm uuid=86b058e4-9696-aa48-1712-61bb95c62cf2 parent=1 pivot=(-4.0,13.0,0.0) children=[]
+  bone 5 left_arm uuid=073f944e-9ef9-fc9e-868e-584465333af1 parent=1 pivot=(4.0,13.0,0.0) children=[]
+  bone 6 cloth uuid=e4ca6466-c86c-e2f7-9fc5-d1d49759a3b5 parent=1 pivot=(0.0,9.0,0.0) children=[]
+  bone 7 right_leg uuid=f447a9d3-a318-d10f-1394-56ade32ede96 parent=-1 pivot=(-2.0,7.0,0.0) children=[]
+  bone 8 left_leg uuid=9f6a6747-125f-40f0-fe37-e05eed82fb3b parent=-1 pivot=(2.0,7.0,0.0) children=[]
+cubes 26
+  cube torso bone=1 trans=(-0.1875,0.41151103,-0.12226845) left=(-0.10452847,0.0,0.0,0.99452186) scale=(0.375,0.43750003,0.25) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=38.0,16.0,32.0,20.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=22.0,20.0,26.0,27.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=26.0,20.0,32.0,27.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=36.0,20.0,42.0,27.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=32.0,20.0,26.0,16.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=32.0,20.0,36.0,27.0 rot=0 ref=0 tex=woodland_trickster
+  cube shoulder_yoke bone=1 trans=(-0.25,0.77831644,-0.20023534) left=(-0.10452847,0.0,0.0,0.9945219) scale=(0.5,0.125,0.25) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=20.0,32.0,12.0,36.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=0.0,36.0,4.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=4.0,36.0,12.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=16.0,36.0,24.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=12.0,36.0,4.0,32.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=12.0,36.0,16.0,38.0 rot=0 ref=0 tex=woodland_trickster
+  cube spine_roots bone=1 trans=(-0.0625,0.7561656,-0.0038381815) left=(-0.10452847,0.0,0.0,0.9945219) scale=(0.125,0.18750001,0.125) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=6.0,51.0,4.0,53.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=0.0,53.0,2.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=2.0,53.0,4.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=6.0,53.0,8.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=4.0,53.0,2.0,51.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=4.0,53.0,6.0,56.0 rot=0 ref=0 tex=woodland_trickster
+  cube waist_wrap bone=6 trans=(-0.1875,0.2915389,-0.1863297) left=(-0.052335955,0.0,0.0,0.9986295) scale=(0.375,0.24999999,0.375) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=48.0,0.0,42.0,6.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=30.0,6.0,36.0,10.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=36.0,6.0,42.0,10.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=48.0,6.0,54.0,10.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=42.0,6.0,36.0,0.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=42.0,6.0,48.0,10.0 rot=0 ref=0 tex=woodland_trickster
+  cube hem_strip_back bone=6 trans=(-0.1875,0.07557355,0.15059051) left=(-0.05233595,0.0,0.0,0.9986295) scale=(0.125,0.3125,0.062499996) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=21.0,51.0,19.0,52.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=16.0,52.0,17.0,57.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=17.0,52.0,19.0,57.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=20.0,52.0,22.0,57.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=19.0,52.0,17.0,51.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=19.0,52.0,20.0,57.0 rot=0 ref=0 tex=woodland_trickster
+  cube hem_strip_front bone=6 trans=(0.0625,0.10506602,-0.16673061) left=(-0.05233596,0.0,0.0,0.99862957) scale=(0.125,0.24999999,0.062499996) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=33.0,51.0,31.0,52.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=28.0,52.0,29.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=29.0,52.0,31.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=32.0,52.0,34.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=31.0,52.0,29.0,51.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=31.0,52.0,32.0,56.0 rot=0 ref=0 tex=woodland_trickster
+  cube head_core bone=2 trans=(-0.1875,0.84584045,-0.27743423) left=(-0.05233595,0.0,0.0,0.9986295) scale=(0.375,0.375,0.3125) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=17.0,16.0,11.0,21.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=0.0,21.0,5.0,27.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=5.0,21.0,11.0,27.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=16.0,21.0,22.0,27.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=11.0,21.0,5.0,16.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=11.0,21.0,16.0,27.0 rot=0 ref=0 tex=woodland_trickster
+  cube jaw bone=2 trans=(-0.125,0.7149922,-0.32652578) left=(-0.052335955,0.0,0.0,0.9986295) scale=(0.25,0.12499999,0.1875) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=37.0,42.0,33.0,45.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=26.0,45.0,29.0,47.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=29.0,45.0,33.0,47.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=36.0,45.0,40.0,47.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=33.0,45.0,29.0,42.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=33.0,45.0,36.0,47.0 rot=0 ref=0 tex=woodland_trickster
+  cube ear_right bone=2 trans=(-0.24694102,1.0024295,-0.16820386) left=(-0.051691614,-0.008187149,-0.15622011,0.98633474) scale=(0.062499993,0.18749999,0.124999985) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=26.0,51.0,25.0,53.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=22.0,53.0,24.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=24.0,53.0,25.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=27.0,53.0,28.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=25.0,53.0,24.0,51.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=25.0,53.0,27.0,56.0 rot=0 ref=0 tex=woodland_trickster
+  cube ear_left bone=2 trans=(0.18749999,0.98322177,-0.16618504) left=(-0.051691614,0.008187149,0.15622011,0.98633474) scale=(0.062499993,0.18749999,0.124999985) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=26.0,51.0,25.0,53.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=22.0,53.0,24.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=24.0,53.0,25.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=27.0,53.0,28.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=25.0,53.0,24.0,51.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=25.0,53.0,27.0,56.0 rot=0 ref=0 tex=woodland_trickster
+  cube hood_crown bone=3 trans=(-0.25,1.2122532,-0.37879002) left=(-0.05233596,0.0,0.0,0.9986295) scale=(0.5,0.12499999,0.43749997) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=23.0,0.0,15.0,7.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=0.0,7.0,7.0,9.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=7.0,7.0,15.0,9.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=22.0,7.0,30.0,9.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=15.0,7.0,7.0,0.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=15.0,7.0,22.0,9.0 rot=0 ref=0 tex=woodland_trickster
+  cube hood_back bone=3 trans=(-0.25,0.8785056,0.033353858) left=(-0.05233596,0.0,0.0,0.9986295) scale=(0.5,0.43749997,0.062499996) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=17.0,42.0,9.0,43.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=0.0,43.0,1.0,50.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=1.0,43.0,9.0,50.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=10.0,43.0,18.0,50.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=9.0,43.0,1.0,42.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=9.0,43.0,10.0,50.0 rot=0 ref=0 tex=woodland_trickster
+  cube hood_flap_right bone=3 trans=(-0.25,0.9079981,-0.28396726) left=(-0.05233595,0.0,0.0,0.9986295) scale=(0.0625,0.3125,0.24999999) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=48.0,16.0,47.0,20.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=42.0,20.0,46.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=46.0,20.0,47.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=51.0,20.0,52.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=47.0,20.0,46.0,16.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=47.0,20.0,51.0,25.0 rot=0 ref=0 tex=woodland_trickster
+  cube hood_flap_left bone=3 trans=(0.1875,0.9079981,-0.28396726) left=(-0.05233595,0.0,0.0,0.9986295) scale=(0.0625,0.3125,0.24999999) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=48.0,16.0,47.0,20.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=42.0,20.0,46.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=46.0,20.0,47.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=51.0,20.0,52.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=47.0,20.0,46.0,16.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=47.0,20.0,51.0,25.0 rot=0 ref=0 tex=woodland_trickster
+  cube leaf_tuft bone=3 trans=(-0.11598114,1.4052866,-0.2696566) left=(0.06937435,-0.018151177,-0.102940455,0.9920993) scale=(0.24999999,0.0625,0.18750001) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=59.0,42.0,55.0,45.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=48.0,45.0,51.0,46.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=51.0,45.0,55.0,46.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=58.0,45.0,62.0,46.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=55.0,45.0,51.0,42.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=55.0,45.0,58.0,46.0 rot=0 ref=0 tex=woodland_trickster
+  cube leaf_sprig bone=3 trans=(-0.05891675,1.3399246,-0.0741975) left=(-0.2244031,-0.008501175,0.06923653,0.97199655) scale=(0.125,0.18749999,0.125) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=14.0,51.0,12.0,53.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=8.0,53.0,10.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=10.0,53.0,12.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=14.0,53.0,16.0,56.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=12.0,53.0,10.0,51.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=12.0,53.0,14.0,56.0 rot=0 ref=0 tex=woodland_trickster
+  cube twig bone=3 trans=(0.12499999,1.3005428,-0.13669258) left=(-0.05119229,-0.010881255,-0.20762675,0.9768071) scale=(0.06250001,0.1875,0.0625) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=37.0,51.0,36.0,52.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=34.0,52.0,35.0,55.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=35.0,52.0,36.0,55.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=37.0,52.0,38.0,55.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=36.0,52.0,35.0,51.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=36.0,52.0,37.0,55.0 rot=0 ref=0 tex=woodland_trickster
+  cube arm_right bone=4 trans=(-0.27351066,0.41984734,-0.08673154) left=(-0.06966088,0.0072837584,0.05182663,0.996197) scale=(0.12499999,0.43750003,0.12499999) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=58.0,16.0,56.0,18.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=52.0,18.0,54.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=54.0,18.0,56.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=58.0,18.0,60.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=56.0,18.0,54.0,16.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=56.0,18.0,58.0,25.0 rot=0 ref=0 tex=woodland_trickster
+  cube hand_right bone=4 trans=(-0.25395933,0.23517433,-0.060849614) left=(-0.06966088,0.0072837584,0.051826634,0.996197) scale=(0.12499999,0.25,0.12499999) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=46.0,42.0,44.0,44.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=40.0,44.0,42.0,48.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=42.0,44.0,44.0,48.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=46.0,44.0,48.0,48.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=44.0,44.0,42.0,42.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=44.0,44.0,46.0,48.0 rot=0 ref=0 tex=woodland_trickster
+  cube arm_left bone=5 trans=(0.14919542,0.4326279,-0.089448124) left=(-0.06966088,-0.0072837584,-0.05182663,0.996197) scale=(0.12499999,0.43750003,0.12499999) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=58.0,16.0,56.0,18.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=52.0,18.0,54.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=54.0,18.0,56.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=58.0,18.0,60.0,25.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=56.0,18.0,54.0,16.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=56.0,18.0,58.0,25.0 rot=0 ref=0 tex=woodland_trickster
+  cube hand_left bone=5 trans=(0.12964408,0.24795486,-0.0635662) left=(-0.06966088,-0.0072837584,-0.051826634,0.996197) scale=(0.12499999,0.25,0.12499999) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    face DOWN uv=46.0,42.0,44.0,44.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=40.0,44.0,42.0,48.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=42.0,44.0,44.0,48.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=46.0,44.0,48.0,48.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=44.0,44.0,42.0,42.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=44.0,44.0,46.0,48.0 rot=0 ref=0 tex=woodland_trickster
+  cube leg_right bone=7 trans=(-0.1875,0.125,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.3125,0.125) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    geometry from=(-3.0,2.0,-1.0) to=(-1.0,7.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=24.0,42.0,22.0,44.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=18.0,44.0,20.0,49.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=20.0,44.0,22.0,49.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=24.0,44.0,26.0,49.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=22.0,44.0,20.0,42.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=22.0,44.0,24.0,49.0 rot=0 ref=0 tex=woodland_trickster
+  cube foot_right bone=7 trans=(-0.1875,0.0,-0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.25) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    geometry from=(-3.0,0.0,-3.0) to=(-1.0,2.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=32.0,32.0,30.0,36.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=24.0,36.0,28.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=28.0,36.0,30.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=34.0,36.0,36.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=30.0,36.0,28.0,32.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=30.0,36.0,34.0,38.0 rot=0 ref=0 tex=woodland_trickster
+  cube root_cuff_right bone=7 trans=(-0.1875,0.125,-0.125) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.25) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    geometry from=(-3.0,2.0,-2.0) to=(-1.0,4.0,2.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=44.0,32.0,42.0,36.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=36.0,36.0,40.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=40.0,36.0,42.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=46.0,36.0,48.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=42.0,36.0,40.0,32.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=42.0,36.0,46.0,38.0 rot=0 ref=0 tex=woodland_trickster
+  cube leg_left bone=8 trans=(0.0625,0.125,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.3125,0.125) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    geometry from=(1.0,2.0,-1.0) to=(3.0,7.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=24.0,42.0,22.0,44.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=18.0,44.0,20.0,49.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=20.0,44.0,22.0,49.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=24.0,44.0,26.0,49.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=22.0,44.0,20.0,42.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=22.0,44.0,24.0,49.0 rot=0 ref=0 tex=woodland_trickster
+  cube foot_left bone=8 trans=(0.0625,0.0,-0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.125,0.25) right=(0.0,0.0,0.0,1.0) texture=woodland_trickster light=0
+    geometry from=(1.0,0.0,-3.0) to=(3.0,2.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=32.0,32.0,30.0,36.0 rot=0 ref=0 tex=woodland_trickster
+    face EAST uv=24.0,36.0,28.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face NORTH uv=28.0,36.0,30.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face SOUTH uv=34.0,36.0,36.0,38.0 rot=0 ref=0 tex=woodland_trickster
+    face UP uv=30.0,36.0,28.0,32.0 rot=0 ref=0 tex=woodland_trickster
+    face WEST uv=30.0,36.0,34.0,38.0 rot=0 ref=0 tex=woodland_trickster
+animations 3
+  anim animation.attack loop=ONCE length=0.62
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.14 value=6.0,12.0,0.0 interp=LINEAR
+      rotation t=0.26 value=-10.0,-14.0,0.0 interp=LINEAR
+      rotation t=0.4 value=-3.0,-5.0,0.0 interp=LINEAR
+      rotation t=0.62 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.14 value=0.0,0.3,0.0 interp=LINEAR
+      position t=0.26 value=0.0,-0.4,0.0 interp=LINEAR
+      position t=0.4 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.62 value=0.0,0.0,0.0 interp=LINEAR
+    animator cloth
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.2 value=-6.0,4.0,0.0 interp=LINEAR
+      rotation t=0.34 value=10.0,-6.0,0.0 interp=LINEAR
+      rotation t=0.62 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.14 value=-6.0,8.0,0.0 interp=LINEAR
+      rotation t=0.26 value=10.0,-10.0,0.0 interp=LINEAR
+      rotation t=0.4 value=2.0,-3.0,0.0 interp=LINEAR
+      rotation t=0.62 value=0.0,0.0,0.0 interp=LINEAR
+    animator hood
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.2 value=-8.0,6.0,0.0 interp=LINEAR
+      rotation t=0.32 value=12.0,-8.0,0.0 interp=LINEAR
+      rotation t=0.62 value=0.0,0.0,0.0 interp=LINEAR
+    animator left_arm
+      rotation t=0.0 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.14 value=18.0,0.0,8.0 interp=LINEAR
+      rotation t=0.26 value=-14.0,0.0,-6.0 interp=LINEAR
+      rotation t=0.62 value=0.0,0.0,0.0 interp=LINEAR
+    animator left_leg
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.14 value=4.0,0.0,0.0 interp=LINEAR
+      rotation t=0.26 value=10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=3.0,0.0,0.0 interp=LINEAR
+      rotation t=0.62 value=0.0,0.0,0.0 interp=LINEAR
+    animator right_arm
+      rotation t=0.0 value=-15.0,0.0,0.0 interp=LINEAR
+      rotation t=0.14 value=-105.0,0.0,-18.0 interp=LINEAR
+      rotation t=0.26 value=58.0,0.0,10.0 interp=LINEAR
+      rotation t=0.4 value=22.0,0.0,0.0 interp=LINEAR
+      rotation t=0.62 value=0.0,0.0,0.0 interp=LINEAR
+    animator right_leg
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.14 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.26 value=-12.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=-4.0,0.0,0.0 interp=LINEAR
+      rotation t=0.62 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.idle loop=LOOP length=4.0
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-1.6,0.0,0.0 interp=LINEAR
+      rotation t=2.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.0 value=1.6,0.0,0.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=1.0 value=0.0,0.2,0.0 interp=LINEAR
+      position t=2.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=3.0 value=0.0,0.2,0.0 interp=LINEAR
+      position t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator cloth
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=1.8,0.0,1.0 interp=LINEAR
+      rotation t=2.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.0 value=1.8,0.0,-1.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.3 value=-1.0,5.0,0.0 interp=LINEAR
+      rotation t=2.1 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.2 value=-1.0,-6.0,1.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator hood
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.6 value=1.5,-2.0,0.0 interp=LINEAR
+      rotation t=2.4 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.5 value=1.5,2.0,0.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator left_arm
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-2.0,0.0,1.0 interp=LINEAR
+      rotation t=2.4 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.4 value=2.0,0.0,-1.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator right_arm
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=2.0,0.0,-1.0 interp=LINEAR
+      rotation t=2.4 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=3.4 value=-2.0,0.0,1.0 interp=LINEAR
+      rotation t=4.0 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.walk loop=LOOP length=1.0
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.25 value=-1.5,3.0,0.0 interp=LINEAR
+      rotation t=0.5 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.75 value=-1.5,-3.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.25 value=0.0,0.5,0.0 interp=LINEAR
+      position t=0.5 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.75 value=0.0,0.5,0.0 interp=LINEAR
+      position t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator cloth
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.3 value=5.0,0.0,2.0 interp=LINEAR
+      rotation t=0.6 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.85 value=5.0,0.0,-2.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.25 value=-3.0,0.0,2.0 interp=LINEAR
+      rotation t=0.5 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.75 value=-3.0,0.0,-2.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator hood
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.35 value=-4.0,-3.0,0.0 interp=LINEAR
+      rotation t=0.6 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.85 value=-4.0,3.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator left_arm
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.25 value=20.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.75 value=-20.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator left_leg
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.25 value=-26.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.75 value=26.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator right_arm
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.25 value=-20.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.75 value=20.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator right_leg
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.25 value=26.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.75 value=-26.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,0.0 interp=LINEAR

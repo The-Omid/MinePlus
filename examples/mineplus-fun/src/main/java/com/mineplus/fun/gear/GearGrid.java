@@ -188,6 +188,14 @@ final class GearGrid {
         if (world == null) {
             return false;
         }
+        // The power probe must never sync-load a chunk: an unloaded gear cannot
+        // drive anything anyway, and asking the server for its block state makes
+        // Moonrise generate the chunk on the tick thread (measured: 18.1 TPS and
+        // multi-second freezes). The next evaluation after its chunk loads sees
+        // the real redstone state.
+        if (!world.isChunkLoaded(coordinate.x() >> 4, coordinate.z() >> 4)) {
+            return false;
+        }
         Block anchor = world.getBlockAt(coordinate.x(), coordinate.y(), coordinate.z());
         if (anchor.isBlockPowered() || anchor.isBlockIndirectlyPowered()) {
             return true;

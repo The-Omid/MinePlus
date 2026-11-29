@@ -52,4 +52,9 @@ javacc_args_**.txt
 .bbweb/
 
 dist
-.github/
+# CI workflows are tracked; any other .github content is not.
+.github/*
+!.github/workflows/
+# local server artifacts
+dump.rdb
+server.pid

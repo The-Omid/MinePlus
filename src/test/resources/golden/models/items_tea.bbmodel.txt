@@ -1,0 +1,147 @@
+model tea
+format mineplus_model
+itemParent null
+resolution 16x16
+textures 0
+embedded 0
+display 4
+  display fixed rot=(0.0,0.0,0.0) trans=(0.0,0.0,0.0) scale=(0.9,0.9,0.9)
+  display ground rot=(0.0,0.0,0.0) trans=(0.0,0.0,0.0) scale=(0.5,0.5,0.5)
+  display gui rot=(30.0,-135.0,0.0) trans=(0.0,0.0,0.0) scale=(0.625,0.625,0.625)
+  display head rot=(0.0,0.0,0.0) trans=(0.0,12.0,0.0) scale=(0.8,0.8,0.8)
+anchors 0
+bones 7
+  bone 0 tea_cup uuid=TEA-ROOT-GROUP-0001 parent=-1 pivot=(0.0,0.0,0.0) children=[1, 6]
+  bone 1 cup_assembly uuid=TEA-ASSEMBLY-GROUP-0001 parent=0 pivot=(0.0,0.0,0.0) children=[2, 3, 4, 5]
+  bone 2 cup uuid=TEA-CUP-GROUP-0001 parent=1 pivot=(0.0,0.0,0.0) children=[]
+  bone 3 tea uuid=TEA-LIQUID-GROUP-0001 parent=1 pivot=(0.0,2.0,0.0) children=[]
+  bone 4 handle uuid=TEA-HANDLE-GROUP-0001 parent=1 pivot=(0.0,0.0,0.0) children=[]
+  bone 5 steam uuid=TEA-STEAM-GROUP-0001 parent=1 pivot=(0.0,8.0,0.0) children=[]
+  bone 6 saucer uuid=TEA-SAUCER-GROUP-0001 parent=0 pivot=(0.0,0.0,0.0) children=[]
+cubes 12
+  cube saucer bone=6 trans=(-0.375,0.0,-0.375) left=(0.0,0.0,0.0,1.0) scale=(0.75,0.0625,0.75) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(-6.0,0.0,-6.0) to=(6.0,1.0,6.0) origin=(0.0,0.5,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,8.0,16.0,10.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,8.0,16.0,10.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,8.0,16.0,10.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,8.0,16.0,10.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,8.0,16.0,10.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,8.0,16.0,10.0 rot=0 ref=0 tex=null
+  cube cup_base bone=2 trans=(-0.25,0.0625,-0.25) left=(0.0,0.0,0.0,1.0) scale=(0.5,0.0625,0.5) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(-4.0,1.0,-4.0) to=(4.0,2.0,4.0) origin=(0.0,1.5,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+  cube cup_wall_n bone=2 trans=(-0.25,0.125,-0.25) left=(0.0,0.0,0.0,1.0) scale=(0.5,0.3125,0.0625) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(-4.0,2.0,-4.0) to=(4.0,7.0,-3.0) origin=(0.0,4.5,-3.5) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+  cube cup_wall_s bone=2 trans=(-0.25,0.125,0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.5,0.3125,0.0625) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(-4.0,2.0,3.0) to=(4.0,7.0,4.0) origin=(0.0,4.5,3.5) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+  cube cup_wall_w bone=2 trans=(-0.25,0.125,-0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.0625,0.3125,0.375) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(-4.0,2.0,-3.0) to=(-3.0,7.0,3.0) origin=(-3.5,4.5,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+  cube cup_wall_e bone=2 trans=(0.1875,0.125,-0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.0625,0.3125,0.375) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(3.0,2.0,-3.0) to=(4.0,7.0,3.0) origin=(3.5,4.5,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,0.0,16.0,4.0 rot=0 ref=0 tex=null
+  cube tea bone=3 trans=(-0.1875,0.125,-0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.375,0.25,0.375) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(-3.0,2.0,-3.0) to=(3.0,6.0,3.0) origin=(0.0,2.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,5.0,8.0,8.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,5.0,8.0,8.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,5.0,8.0,8.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,5.0,8.0,8.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,5.0,8.0,8.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,5.0,8.0,8.0 rot=0 ref=0 tex=null
+  cube handle_top bone=4 trans=(0.25,0.3125,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.0625,0.125) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(4.0,5.0,-1.0) to=(6.0,6.0,1.0) origin=(5.0,5.5,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+  cube handle_bar bone=4 trans=(0.3125,0.1875,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.0625,0.1875,0.125) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(5.0,3.0,-1.0) to=(6.0,6.0,1.0) origin=(5.5,4.5,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+  cube handle_bot bone=4 trans=(0.25,0.1875,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.0625,0.0625,0.125) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(4.0,3.0,-1.0) to=(5.0,4.0,1.0) origin=(4.5,3.5,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face EAST uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face NORTH uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face SOUTH uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face UP uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+    face WEST uv=0.0,12.0,8.0,14.0 rot=0 ref=0 tex=null
+  cube steam_1 bone=5 trans=(-0.125,0.5,-0.125) left=(0.0,0.0,0.0,1.0) scale=(0.0625,0.1875,0.0625) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(-2.0,8.0,-2.0) to=(-1.0,11.0,-1.0) origin=(-1.5,9.5,-1.5) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face EAST uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face NORTH uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face SOUTH uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face UP uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face WEST uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+  cube steam_2 bone=5 trans=(0.0625,0.5625,0.0) left=(0.0,0.0,0.0,1.0) scale=(0.0625,0.1875,0.0625) right=(0.0,0.0,0.0,1.0) texture=null light=0
+    geometry from=(1.0,9.0,0.0) to=(2.0,12.0,1.0) origin=(1.5,10.5,0.5) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face EAST uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face NORTH uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face SOUTH uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face UP uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+    face WEST uv=8.0,12.0,12.0,16.0 rot=0 ref=0 tex=null
+animations 4
+  anim drink_firstperson loop=ONCE length=1.6
+    animator cup_assembly
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.35 value=-38.0,0.0,6.0 interp=BEZIER
+      rotation t=0.9 value=-38.0,0.0,6.0 interp=BEZIER
+      rotation t=1.3 value=-30.0,0.0,4.0 interp=BEZIER
+      rotation t=1.6 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.35 value=0.0,5.0,2.0 interp=BEZIER
+      position t=0.9 value=0.0,5.0,2.0 interp=BEZIER
+      position t=1.6 value=0.0,0.0,0.0 interp=LINEAR
+  anim empty loop=ONCE length=2.0
+    animator tea
+      scale t=0.0 value=1.0,1.0,1.0 interp=LINEAR
+      scale t=1.7 value=1.0,0.02,1.0 interp=BEZIER
+      scale t=2.0 value=1.0,0.02,1.0 interp=LINEAR
+  anim fill loop=ONCE length=2.0
+    animator tea
+      scale t=0.0 value=1.0,0.02,1.0 interp=LINEAR
+      scale t=1.7 value=1.0,1.0,1.0 interp=BEZIER
+      scale t=2.0 value=1.0,1.0,1.0 interp=LINEAR
+  anim steam_idle loop=LOOP length=3.0
+    animator steam
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.5 value=0.0,0.0,4.0 interp=BEZIER
+      rotation t=3.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=1.5 value=0.0,0.75,0.0 interp=BEZIER
+      position t=3.0 value=0.0,0.0,0.0 interp=LINEAR

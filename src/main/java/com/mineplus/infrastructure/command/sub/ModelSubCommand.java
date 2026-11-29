@@ -181,15 +181,14 @@ public final class ModelSubCommand implements SubCommand {
                             com.mineplus.infrastructure.definition.ItemCategory.MACHINE_COMPONENT,
                             null, null, java.util.List.of()));
                     UUID packInstanceId = UUID.randomUUID();
-                    org.bukkit.Bukkit.getScheduler().runTaskLater(
-                            org.bukkit.Bukkit.getPluginManager().getPlugin("Mineplus"),
+                    com.mineplus.util.SchedulerCompat.runLater(context.plugin(), 40L,
                             () -> {
                                 if (!packSystem.modelRenderer().attach(packInstanceId, model, placement)) {
                                     UUID fallbackId = context.virtualBlockManager().spawnModel(model, placement);
                                     player.sendMessage(ChatColor.YELLOW + "Pack display unavailable; spawned virtual model "
                                             + fallbackId);
                                 }
-                            }, 40L);
+                            });
                     sender.sendMessage(ChatColor.GREEN + "Spawned debug model '" + modelKey
                             + "' (resourcepack); attaching after the pack compiles");
                     return true;

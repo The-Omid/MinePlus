@@ -5,7 +5,6 @@ import com.mineplus.infrastructure.fx.Sounds;
 import com.mineplus.infrastructure.mob.BehaviorAction;
 import com.mineplus.infrastructure.mob.BehaviorContext;
 import java.util.List;
-import java.util.Random;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
 import org.bukkit.Material;
@@ -76,7 +75,7 @@ public final class PlantFlowerAction implements BehaviorAction {
      * Biome-flavored flower choice: {@code null} keeps unsupported biomes bare,
      * mirroring how the Core's sapling mapping behaves.
      */
-    private static Material flowerFor(Biome biome, Random random) {
+    private static Material flowerFor(Biome biome, java.util.random.RandomGenerator random) {
         if (biome == null) {
             return null;
         }

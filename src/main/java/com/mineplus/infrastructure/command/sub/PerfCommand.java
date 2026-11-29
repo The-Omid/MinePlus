@@ -4,6 +4,7 @@ import com.mineplus.infrastructure.PluginContext;
 import com.mineplus.infrastructure.command.SubCommand;
 import com.mineplus.infrastructure.perf.PerfRegistry;
 import com.mineplus.infrastructure.perf.PerfSnapshot;
+import com.mineplus.util.SchedulerCompat;
 import java.io.File;
 import java.io.IOException;
 import java.nio.file.Files;
@@ -12,7 +13,6 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
-import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.command.CommandSender;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -107,7 +107,7 @@ public final class PerfCommand implements SubCommand {
         JavaPlugin plugin = context.plugin();
         PerfSnapshot snapshot = perf.snapshot();
         sender.sendMessage(ChatColor.YELLOW + "Writing performance snapshot...");
-        Bukkit.getScheduler().runTaskAsynchronously(plugin, () -> {
+        SchedulerCompat.runAsync(plugin, () -> {
             File directory = new File(plugin.getDataFolder(), "perf");
             String name = "perf-" + Instant.now().toString().replace(':', '-') + ".json";
             File target = new File(directory, name);
@@ -122,7 +122,7 @@ public final class PerfCommand implements SubCommand {
                 message = ChatColor.RED + "Snapshot failed: " + exception.getMessage();
             }
             final String result = message;
-            Bukkit.getScheduler().runTask(plugin, () -> sender.sendMessage(result));
+            SchedulerCompat.runNow(plugin, () -> sender.sendMessage(result));
         });
     }
 

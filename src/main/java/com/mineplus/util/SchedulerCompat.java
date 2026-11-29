@@ -175,6 +175,36 @@ public final class SchedulerCompat {
     }
 
     /**
+     * Runs a server-scoped action off the main thread (the global async
+     * scheduler on Folia). Used for file IO that must not stall a tick; when no
+     * async scheduler exists the action is dropped and the caller keeps its
+     * main-thread path.
+     */
+    public static void runAsync(Plugin plugin, Runnable action) {
+        if (FOLIA) {
+            try {
+                Class<?> asyncScheduler = Class.forName(
+                        "io.papermc.paper.threadedregions.scheduler.AsyncScheduler");
+                Object scheduler = Bukkit.class.getMethod("getAsyncScheduler").invoke(null);
+                if (scheduler == null) {
+                    return;
+                }
+                asyncScheduler.getMethod("runNow", Plugin.class, Consumer.class)
+                        .invoke(scheduler, plugin, consumer(action));
+            } catch (Throwable ignored) {
+                // No async scheduler on this regionized build; the caller keeps
+                // the work on its own tick.
+            }
+            return;
+        }
+        try {
+            Bukkit.getScheduler().runTaskAsynchronously(plugin, action);
+        } catch (RuntimeException shutdownRace) {
+            // Plugin disabling while the command runs.
+        }
+    }
+
+    /**
      * The reflected Folia surface. Resolved once, and only when the server
      * actually reports itself as regionized, so a Spigot runtime never pays for
      * the lookups and never links a Paper type.

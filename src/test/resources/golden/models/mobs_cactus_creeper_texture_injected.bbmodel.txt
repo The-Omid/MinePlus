@@ -1,0 +1,261 @@
+model cactus_creeper_texture_injected
+format bedrock
+itemParent null
+resolution 64x64
+textures 1
+  texture 0 = cactus_creeper
+embedded 1
+  embedded cactus_creeper declared=cactus_creeper size=64x64 bytes=889
+display 0
+anchors 0
+bones 7
+  bone 0 body uuid=c9439fff-4d9c-6052-ba52-1d745ae7d623 parent=-1 pivot=(0.0,5.0,0.0) children=[1, 3, 4, 5, 6]
+  bone 1 head uuid=5d0b882b-acd5-7937-0b32-847c9ee92026 parent=0 pivot=(0.0,11.0,0.0) children=[2]
+  bone 2 flower uuid=ea809291-33c2-ae44-f648-879ff167dec9 parent=1 pivot=(0.0,19.0,0.0) children=[]
+  bone 3 leg_fl uuid=6e0ee99d-11d7-bfc1-f9f3-eca8fdf79896 parent=0 pivot=(-2.0,5.0,-2.0) children=[]
+  bone 4 leg_fr uuid=a21e15ba-86e6-022c-9ae8-4a4fb9d23a31 parent=0 pivot=(2.0,5.0,-2.0) children=[]
+  bone 5 leg_bl uuid=2192eed5-211d-f4b4-814b-59036db2cbe5 parent=0 pivot=(-2.0,5.0,2.0) children=[]
+  bone 6 leg_br uuid=c63c7e65-7c1b-a1ae-adc2-2ba81c814e85 parent=0 pivot=(2.0,5.0,2.0) children=[]
+cubes 7
+  cube body_geo bone=0 trans=(-0.25,0.3125,-0.1875) left=(0.0,0.0,0.0,1.0) scale=(0.5,0.375,0.375) right=(0.0,0.0,0.0,1.0) texture=cactus_creeper light=0
+    geometry from=(-4.0,5.0,-3.0) to=(4.0,11.0,3.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=22.0,8.0,8.0,6.0 rot=0 ref=0 tex=cactus_creeper
+    face EAST uv=8.0,8.0,6.0,6.0 rot=0 ref=0 tex=cactus_creeper
+    face NORTH uv=0.0,8.0,8.0,6.0 rot=0 ref=0 tex=cactus_creeper
+    face SOUTH uv=0.0,8.0,8.0,6.0 rot=0 ref=0 tex=cactus_creeper
+    face UP uv=14.0,8.0,8.0,6.0 rot=0 ref=0 tex=cactus_creeper
+    face WEST uv=8.0,8.0,6.0,6.0 rot=0 ref=0 tex=cactus_creeper
+  cube head_geo bone=1 trans=(-0.25,0.6875,-0.375) left=(0.0,0.0,0.0,1.0) scale=(0.5,0.5,0.5) right=(0.0,0.0,0.0,1.0) texture=cactus_creeper light=0
+    geometry from=(-4.0,11.0,-6.0) to=(4.0,19.0,2.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=32.0,0.0,8.0,8.0 rot=0 ref=0 tex=cactus_creeper
+    face EAST uv=16.0,0.0,8.0,8.0 rot=0 ref=0 tex=cactus_creeper
+    face NORTH uv=0.0,0.0,8.0,8.0 rot=0 ref=0 tex=cactus_creeper
+    face SOUTH uv=8.0,0.0,8.0,8.0 rot=0 ref=0 tex=cactus_creeper
+    face UP uv=24.0,0.0,8.0,8.0 rot=0 ref=0 tex=cactus_creeper
+    face WEST uv=16.0,0.0,8.0,8.0 rot=0 ref=0 tex=cactus_creeper
+  cube leg_fl_geo bone=3 trans=(-0.25,0.0,-0.25) left=(0.0,0.0,0.0,1.0) scale=(0.25,0.3125,0.25) right=(0.0,0.0,0.0,1.0) texture=cactus_creeper light=0
+    geometry from=(-4.0,0.0,-4.0) to=(0.0,5.0,0.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=16.0,4.0,12.0,8.0 rot=0 ref=0 tex=cactus_creeper
+    face EAST uv=4.0,8.0,8.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face NORTH uv=8.0,8.0,12.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face SOUTH uv=16.0,8.0,20.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face UP uv=12.0,8.0,8.0,4.0 rot=0 ref=0 tex=cactus_creeper
+    face WEST uv=12.0,8.0,16.0,13.0 rot=0 ref=0 tex=cactus_creeper
+  cube leg_bl_geo bone=5 trans=(-0.25,0.0,0.0) left=(0.0,0.0,0.0,1.0) scale=(0.25,0.3125,0.25) right=(0.0,0.0,0.0,1.0) texture=cactus_creeper light=0
+    geometry from=(-4.0,0.0,0.0) to=(0.0,5.0,4.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=16.0,4.0,12.0,8.0 rot=0 ref=0 tex=cactus_creeper
+    face EAST uv=4.0,8.0,8.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face NORTH uv=8.0,8.0,12.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face SOUTH uv=16.0,8.0,20.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face UP uv=12.0,8.0,8.0,4.0 rot=0 ref=0 tex=cactus_creeper
+    face WEST uv=12.0,8.0,16.0,13.0 rot=0 ref=0 tex=cactus_creeper
+  cube leg_fr_geo bone=4 trans=(0.0,0.0,-0.25) left=(0.0,0.0,0.0,1.0) scale=(0.25,0.3125,0.25) right=(0.0,0.0,0.0,1.0) texture=cactus_creeper light=0
+    geometry from=(0.0,0.0,-4.0) to=(4.0,5.0,0.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=16.0,4.0,12.0,8.0 rot=0 ref=0 tex=cactus_creeper
+    face EAST uv=4.0,8.0,8.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face NORTH uv=8.0,8.0,12.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face SOUTH uv=16.0,8.0,20.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face UP uv=12.0,8.0,8.0,4.0 rot=0 ref=0 tex=cactus_creeper
+    face WEST uv=12.0,8.0,16.0,13.0 rot=0 ref=0 tex=cactus_creeper
+  cube leg_br_geo bone=6 trans=(0.0,0.0,0.0) left=(0.0,0.0,0.0,1.0) scale=(0.25,0.3125,0.25) right=(0.0,0.0,0.0,1.0) texture=cactus_creeper light=0
+    geometry from=(0.0,0.0,0.0) to=(4.0,5.0,4.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=16.0,4.0,12.0,8.0 rot=0 ref=0 tex=cactus_creeper
+    face EAST uv=4.0,8.0,8.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face NORTH uv=8.0,8.0,12.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face SOUTH uv=16.0,8.0,20.0,13.0 rot=0 ref=0 tex=cactus_creeper
+    face UP uv=12.0,8.0,8.0,4.0 rot=0 ref=0 tex=cactus_creeper
+    face WEST uv=12.0,8.0,16.0,13.0 rot=0 ref=0 tex=cactus_creeper
+  cube petal_w bone=2 trans=(-0.1875,1.1875,-0.0625) left=(0.0,0.0,0.0,1.0) scale=(0.125,0.0625,0.125) right=(0.0,0.0,0.0,1.0) texture=cactus_creeper light=0
+    geometry from=(-3.0,19.0,-1.0) to=(-1.0,20.0,1.0) origin=(0.0,0.0,0.0) rotation=(0.0,0.0,0.0) rescale=false
+    face DOWN uv=8.0,2.0,6.0,4.0 rot=0 ref=0 tex=cactus_creeper
+    face EAST uv=2.0,4.0,4.0,5.0 rot=0 ref=0 tex=cactus_creeper
+    face NORTH uv=4.0,4.0,6.0,5.0 rot=0 ref=0 tex=cactus_creeper
+    face SOUTH uv=8.0,4.0,10.0,5.0 rot=0 ref=0 tex=cactus_creeper
+    face UP uv=6.0,4.0,4.0,2.0 rot=0 ref=0 tex=cactus_creeper
+    face WEST uv=6.0,4.0,8.0,5.0 rot=0 ref=0 tex=cactus_creeper
+animations 6
+  anim animation.attack loop=ONCE length=0.7
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.15 value=10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=-6.0,0.0,0.0 interp=LINEAR
+      rotation t=0.7 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.15 value=0.0,0.0,-1.5 interp=LINEAR
+      position t=0.4 value=0.0,0.0,0.5 interp=LINEAR
+      position t=0.7 value=0.0,0.0,0.0 interp=LINEAR
+    animator flower
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.2 value=0.0,0.0,20.0 interp=LINEAR
+      rotation t=0.7 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.15 value=18.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.7 value=0.0,0.0,0.0 interp=LINEAR
+    animator leg_bl
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.2 value=15.0,0.0,0.0 interp=LINEAR
+      rotation t=0.7 value=0.0,0.0,0.0 interp=LINEAR
+    animator leg_br
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.2 value=15.0,0.0,0.0 interp=LINEAR
+      rotation t=0.7 value=0.0,0.0,0.0 interp=LINEAR
+    animator leg_fl
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.2 value=-30.0,0.0,0.0 interp=LINEAR
+      rotation t=0.7 value=0.0,0.0,0.0 interp=LINEAR
+    animator leg_fr
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.2 value=-30.0,0.0,0.0 interp=LINEAR
+      rotation t=0.7 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.die loop=ONCE length=1.2
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.3 value=-10.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=-72.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-72.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.9 value=0.0,-1.5,0.0 interp=LINEAR
+      position t=1.2 value=0.0,-1.5,0.0 interp=LINEAR
+    animator flower
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=-30.0,0.0,-35.0 interp=LINEAR
+      rotation t=1.2 value=-30.0,0.0,-35.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=-22.0,0.0,8.0 interp=LINEAR
+      rotation t=1.2 value=-22.0,0.0,8.0 interp=LINEAR
+    animator leg_bl
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=45.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=45.0,0.0,0.0 interp=LINEAR
+    animator leg_br
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=45.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=45.0,0.0,0.0 interp=LINEAR
+    animator leg_fl
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=-55.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-55.0,0.0,0.0 interp=LINEAR
+    animator leg_fr
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=-55.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-55.0,0.0,0.0 interp=LINEAR
+  anim animation.explode loop=ONCE length=1.2
+    animator body
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.4 value=0.4,0.0,0.0 interp=LINEAR
+      position t=0.6 value=-0.4,0.0,0.0 interp=LINEAR
+      position t=0.85 value=0.3,0.0,0.0 interp=LINEAR
+      position t=1.0 value=-0.2,0.0,0.0 interp=LINEAR
+      position t=1.2 value=0.0,0.0,0.0 interp=LINEAR
+      scale t=0.0 value=1.0,1.0,1.0 interp=LINEAR
+      scale t=0.4 value=1.12,1.18,1.12 interp=LINEAR
+      scale t=0.6 value=0.96,1.06,0.96 interp=LINEAR
+      scale t=0.85 value=1.25,1.3,1.25 interp=LINEAR
+      scale t=1.0 value=1.5,1.55,1.5 interp=LINEAR
+      scale t=1.2 value=1.75,1.8,1.75 interp=LINEAR
+    animator flower
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=0.0,540.0,0.0 interp=LINEAR
+    animator head
+      scale t=0.0 value=1.0,1.0,1.0 interp=LINEAR
+      scale t=0.6 value=1.15,1.15,1.15 interp=LINEAR
+      scale t=1.2 value=1.5,1.5,1.5 interp=LINEAR
+    animator leg_bl
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=8.0,0.0,0.0 interp=LINEAR
+    animator leg_br
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=8.0,0.0,0.0 interp=LINEAR
+    animator leg_fl
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=8.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-8.0,0.0,0.0 interp=LINEAR
+    animator leg_fr
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.6 value=8.0,0.0,0.0 interp=LINEAR
+      rotation t=1.2 value=-8.0,0.0,0.0 interp=LINEAR
+  anim animation.idle loop=LOOP length=2.4
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=1.2 value=0.0,0.3,0.0 interp=LINEAR
+      position t=2.4 value=0.0,0.0,0.0 interp=LINEAR
+    animator flower
+      rotation t=0.0 value=0.0,0.0,-4.0 interp=LINEAR
+      rotation t=1.2 value=0.0,0.0,4.0 interp=LINEAR
+      rotation t=2.4 value=0.0,0.0,-4.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,-4.0,0.0 interp=LINEAR
+      rotation t=1.2 value=0.0,4.0,0.0 interp=LINEAR
+      rotation t=2.4 value=0.0,-4.0,0.0 interp=LINEAR
+  anim animation.jump loop=ONCE length=0.9
+    animator body
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.15 value=4.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=-6.0,0.0,0.0 interp=LINEAR
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.15 value=0.0,-1.0,0.0 interp=LINEAR
+      position t=0.4 value=0.0,9.0,0.0 interp=LINEAR
+      position t=0.65 value=0.0,9.0,0.0 interp=LINEAR
+      position t=0.85 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.9 value=0.0,0.0,0.0 interp=LINEAR
+    animator flower
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=-15.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=0.0,0.0,0.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=-8.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=0.0,0.0,0.0 interp=LINEAR
+    animator leg_bl
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=-35.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=0.0,0.0,0.0 interp=LINEAR
+    animator leg_br
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=-35.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=0.0,0.0,0.0 interp=LINEAR
+    animator leg_fl
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=35.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=0.0,0.0,0.0 interp=LINEAR
+    animator leg_fr
+      rotation t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      rotation t=0.4 value=35.0,0.0,0.0 interp=LINEAR
+      rotation t=0.9 value=0.0,0.0,0.0 interp=LINEAR
+  anim animation.walk loop=LOOP length=1.0
+    animator body
+      position t=0.0 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.25 value=0.0,0.5,0.0 interp=LINEAR
+      position t=0.5 value=0.0,0.0,0.0 interp=LINEAR
+      position t=0.75 value=0.0,0.5,0.0 interp=LINEAR
+      position t=1.0 value=0.0,0.0,0.0 interp=LINEAR
+    animator flower
+      rotation t=0.0 value=0.0,0.0,-6.0 interp=LINEAR
+      rotation t=0.5 value=0.0,0.0,6.0 interp=LINEAR
+      rotation t=1.0 value=0.0,0.0,-6.0 interp=LINEAR
+    animator head
+      rotation t=0.0 value=2.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-2.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=2.0,0.0,0.0 interp=LINEAR
+    animator leg_bl
+      rotation t=0.0 value=-26.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=26.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-26.0,0.0,0.0 interp=LINEAR
+    animator leg_br
+      rotation t=0.0 value=26.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-26.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=26.0,0.0,0.0 interp=LINEAR
+    animator leg_fl
+      rotation t=0.0 value=26.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=-26.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=26.0,0.0,0.0 interp=LINEAR
+    animator leg_fr
+      rotation t=0.0 value=-26.0,0.0,0.0 interp=LINEAR
+      rotation t=0.5 value=26.0,0.0,0.0 interp=LINEAR
+      rotation t=1.0 value=-26.0,0.0,0.0 interp=LINEAR

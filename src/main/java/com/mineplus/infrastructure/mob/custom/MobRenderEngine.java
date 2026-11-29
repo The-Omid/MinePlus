@@ -128,7 +128,8 @@ public final class MobRenderEngine {
     private static final int AMBIENT_CADENCE_TICKS = 100;
     /** One ambient opportunity in this many actually vocalizes. */
     private static final int AMBIENT_SKIP_DIVISOR = 3;
-    private static final java.util.Random RANDOM = new java.util.Random();
+    /** Salt for the deterministic ambient seeds below. */
+    private static final long AMBIENT_SEED_SALT = 0x9E3779B97F4A7C15L;
 
     private final Plugin plugin;
     private final PackApi pack;
@@ -732,7 +733,28 @@ public final class MobRenderEngine {
         LivingEntity entity = session.entity;
         Location at = entity.getLocation();
         entity.getWorld().playSound(at, soundName, 1.0f,
-                0.9f + RANDOM.nextFloat() * 0.2f);
+                0.9f + ambientJitter(session, soundName) * 0.2f);
+    }
+
+    /**
+     * Pitch jitter for one ambient play, reproducible for a given mob, tick and
+     * sound: the same state always produces the same pitch, different mobs
+     * differ, and the value moves as the entity ages.
+     */
+    private static float ambientJitter(Session session, String soundName) {
+        long seed = Long.rotateLeft(session.id.getMostSignificantBits(), 17)
+                ^ session.id.getLeastSignificantBits()
+                ^ (long) session.entity.getTicksLived() * AMBIENT_SEED_SALT
+                ^ soundName.hashCode();
+        return new java.util.SplittableRandom(seed).nextFloat();
+    }
+
+    /** Deterministic per-(mob, pass) draw used to skip an ambient cadence. */
+    private static int ambientSkip(Session session, long pass) {
+        long seed = Long.rotateLeft(session.id.getMostSignificantBits(), 31)
+                ^ session.id.getLeastSignificantBits()
+                ^ pass * AMBIENT_SEED_SALT;
+        return new java.util.SplittableRandom(seed).nextInt(AMBIENT_SKIP_DIVISOR);
     }
 
     /**
@@ -751,7 +773,7 @@ public final class MobRenderEngine {
         }
         int phase = Math.floorMod(session.id.hashCode(), AMBIENT_CADENCE_TICKS);
         if ((pass + phase) % AMBIENT_CADENCE_TICKS != 0
-                || RANDOM.nextInt(AMBIENT_SKIP_DIVISOR) != 0) {
+                || ambientSkip(session, pass) != 0) {
             return;
         }
         playLifecycleSound(session, ambient);
@@ -1825,7 +1847,8 @@ public final class MobRenderEngine {
             }
             Map<String, String> aliases = entry.spec != null
                     ? entry.spec.animationMap() : Map.of();
-            return new MobAnimator(animations, aliases, legs, arms);
+            return new MobAnimator(animations, aliases, legs, arms,
+                    id.getMostSignificantBits() ^ id.getLeastSignificantBits());
         }
 
         /** Spawns the rig displays; {@code true} when a presentation exists. */

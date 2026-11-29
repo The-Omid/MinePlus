@@ -1,6 +1,6 @@
 # ⚙️ Configuration Reference
 
-> **Navigate:** [Docs Home](README.md) • [Developer API](developer-api.md) • [Extension Workflows](extension-workflows.md) • [Examples](../examples/README.md)
+> **Navigate:** [Docs Home](index.md) • [Developer API](developer-api.md) • [Extension Workflows](extension-workflows.md) • [Examples](../examples/README.md)
 
 Mineplus is a **zero-content core**: nothing is added to gameplay unless you provide JSON files or call the API. This reference documents every file format and setting you can use to fill that canvas.
 

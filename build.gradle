@@ -47,6 +47,127 @@ configurations {
     testImplementation.extendsFrom compileOnly
 }
 
+// Reproducible archives: same sources and JDK produce the same jar bytes, so a
+// release artifact can be rebuilt and its SHA-256 re-derived by anyone.
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+jar {
+    manifest {
+        attributes(
+                'Implementation-Title': 'Mineplus',
+                'Implementation-Version': project.version,
+                'Implementation-Vendor': 'Tariux')
+    }
+}
+
+// libs/ jars are tracked with checksums in libs/dependencies.lock, and the
+// repositories block above stays empty so a missing jar fails the build instead
+// of resolving silently to a different artifact. verifyLibs checks the hashes;
+// fetchLibs re-downloads the entries that have a public URL (maintenance only,
+// never wired into check because it needs network).
+def libsDir = layout.projectDirectory.dir('libs')
+def libsLock = libsDir.file('dependencies.lock')
+
+static String sha256(java.io.File file) {
+    def digest = java.security.MessageDigest.getInstance('SHA-256')
+    file.withInputStream { stream ->
+        byte[] buffer = new byte[1 << 16]
+        int read
+        while ((read = stream.read(buffer)) >= 0) {
+            digest.update(buffer, 0, read)
+        }
+    }
+    return digest.digest().encodeHex().toString()
+}
+
+def readLibsLock = {
+    List<Map<String, String>> entries = []
+    libsLock.asFile.eachLine('UTF-8') { line ->
+        if (line.startsWith('#') || line.isBlank()) {
+            return
+        }
+        def parts = line.split('\t')
+        if (parts.length != 3) {
+            throw new GradleException("Malformed line in libs/dependencies.lock: " + line)
+        }
+        entries << [file: parts[0], sha256: parts[1], source: parts[2]]
+    }
+    return entries
+}
+
+tasks.register('verifyLibs') {
+    group = 'verification'
+    description = 'Verifies every jar in libs/ against libs/dependencies.lock.'
+    def lock = libsLock.asFile
+    inputs.file(lock)
+    inputs.files(fileTree(libsDir) { include '*.jar' })
+    doLast {
+        List<String> problems = []
+        readLibsLock().each { entry ->
+            def jar = new File(libsDir.asFile, entry.file)
+            if (!jar.isFile()) {
+                problems << "missing " + entry.file
+            } else {
+                def actual = sha256(jar)
+                if (actual != entry.sha256) {
+                    problems << "checksum mismatch " + entry.file + ": lock=" + entry.sha256
+                            + " actual=" + actual
+                }
+            }
+        }
+        if (!problems.isEmpty()) {
+            throw new GradleException("libs/ does not match dependencies.lock:\n  "
+                    + problems.join('\n  '))
+        }
+        println "verifyLibs: ${readLibsLock().size()} jar(s) match dependencies.lock"
+    }
+}
+
+tasks.register('fetchLibs') {
+    group = 'build setup'
+    description = 'Downloads libs/ jars with a public URL and verifies their checksums.'
+    def lock = libsLock.asFile
+    inputs.file(lock)
+    doLast {
+        List<String> missing = []
+        readLibsLock().each { entry ->
+            def jar = new File(libsDir.asFile, entry.file)
+            if (jar.isFile() && sha256(jar) == entry.sha256) {
+                return
+            }
+            if (!entry.source.startsWith('http')) {
+                missing << entry.file + "  (" + entry.source + ")"
+                return
+            }
+            def temp = File.createTempFile(entry.file, '.part')
+            try {
+                temp.withOutputStream { out ->
+                    new URL(entry.source).openStream().withCloseable { input ->
+                        out << input
+                    }
+                }
+                def actual = sha256(temp)
+                if (actual != entry.sha256) {
+                    throw new GradleException("Checksum mismatch for " + entry.source
+                            + ": lock=" + entry.sha256 + " downloaded=" + actual)
+                }
+                java.nio.file.Files.move(temp.toPath(), jar.toPath(),
+                        java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+                println "fetchLibs: fetched " + entry.file
+            } finally {
+                temp.delete()
+            }
+        }
+        if (!missing.isEmpty()) {
+            throw new GradleException("These jars need a manual download (no public URL):\n  "
+                    + missing.join('\n  '))
+        }
+    }
+}
+
 // Plain-Java test runners (no JUnit): one JavaExec per runner main.
 def testRunnerMains = [
         'com.mineplus.test.CustomMobPipelineTest',
@@ -78,6 +199,9 @@ def testRunnerMains = [
         'com.mineplus.test.OccupancySourceTest',
         'com.mineplus.test.HybridFitterTest',
         'com.mineplus.test.CollisionStoreTest',
+        'com.mineplus.test.ImportRuleTest',
+        'com.mineplus.test.ModelGoldenTest',
+        'com.mineplus.test.DocLinkTest',
 ]
 
 tasks.register('testRunners') {

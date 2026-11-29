@@ -1,6 +1,6 @@
 # 🛠️ Extension Workflows
 
-> **Navigate:** [Docs Home](README.md) • [Configuration Reference](config-reference.md) • [Developer API](developer-api.md) • [Examples](../examples/README.md)
+> **Navigate:** [Docs Home](index.md) • [Configuration Reference](config-reference.md) • [Developer API](developer-api.md) • [Examples](../examples/README.md)
 
 Pick the workflow that matches your role. Each one references working sample files from the [`examples/`](../examples/README.md) folder.
 
@@ -136,7 +136,7 @@ Models whose interaction is animation — machines that cycle, items with author
 2. **Fire events, not clip names** — call `context.animationApi().triggerEvent(instanceId, "brew")` and wire the event to a clip in the model's meta `"triggers"` map. Your code never recompiles when an author re-maps an event; a missing mapping is a harmless `false`.
 3. **Complicated items compile themselves** — any-resolution, multi-texture bbmodel items bake through `BbClipBaker` with correct vanilla-window UVs and full texture tables; a re-skin of a vanilla item needs only `.parent(model).texture(png)` on the `PackItemDefinition`.
 
-> 📁 **Working demo:** `/alchemy trigger <event>` in [`examples/mineplus-fun`](../examples/mineplus-fun/README.md) fires a declarative trigger on the pack-block alchemy table.
+> 📁 **Working demo:** `/alchemy trigger <event>` in [`examples/mineplus-fun`](../examples/mineplus-fun/README.md) routes an event through `AnimationApi.triggerEvent` on the pack-block alchemy table. Add a `"triggers"` entry to `alchemy-table.meta.json` and an authored clip to the model to have it play something; until then the command reports that no clip is mapped for the event, which is the documented behaviour of a missing mapping.
 
 > 📖 **API detail:** [Animation Engine](developer-api.md#animation-engine) · [Resource Pack System](pack-system.md)
 

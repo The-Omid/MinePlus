@@ -2,7 +2,15 @@
 
 Welcome to the Mineplus documentation hub. Start here, then follow the path that matches what you're building.
 
-> **New to Mineplus?** Read the [main README](../README.md) first for a 2-minute overview and the quick start.
+> **New to Mineplus?** Read the [main README](../README.md) first for a 2-minute overview, then follow [Install](install.md) → [Quick Start](quickstart.md) → [Concepts](concepts.md).
+
+## 🚩 Start Here
+
+1. [**Install**](install.md) — requirements, folder layout, update and uninstall.
+2. [**Quick Start**](quickstart.md) — one visible, collidable machine in five minutes.
+3. [**Concepts**](concepts.md) — model vs definition vs instance, the two render axes, persistence.
+4. [**Model Authoring**](model-authoring.md) — Blockbench exports that load first time.
+5. [**Configuration Reference**](config-reference.md) — every schema and every key.
 
 ---
 
@@ -11,7 +19,7 @@ Welcome to the Mineplus documentation hub. Start here, then follow the path that
 | I want to... | Read this |
 |---|---|
 | Add machines **without writing code** | [Configuration Reference](config-reference.md) → [JSON-Only Workflow](extension-workflows.md#a-json-only-servers-no-coding) |
-| Author models in **Blockbench** | [Model Authoring Guide](model-authoring-guide.md) |
+| Author models in **Blockbench** | [Model Authoring Guide](model-authoring.md) |
 | Build a **small add-on plugin** | [Developer API](developer-api.md#tier-2-basic-infrastructure-api) → [Basic Add-on Workflow](extension-workflows.md#b-basic-add-on-developers) |
 | Build a **full machine framework** | [Developer API](developer-api.md) → [Advanced Workflow](extension-workflows.md#c-advanced-framework-developers) |
 | See a **complete working module** | [MineplusFun (Juicer, Cannon, Wine, Cabinet, Alchemy)](../examples/mineplus-fun/README.md) · [MineplusGun (firearms)](../examples/mineplus-gun/README.md) |

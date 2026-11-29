@@ -207,7 +207,7 @@ definition's `onInteract`/GUI, else the carrier's own behaviour is left alone
 
 ## 6. Authoring gate for AI agents (deliverable 4)
 
-Extend `docs/model-authoring-guide.md` §9 and
+Extend `docs/model-authoring.md` §9 and
 `devtools/skills/mineplus-model-authoring/SKILL.md` with a block-specific
 checklist that an agent must satisfy *before* handing a `.bbmodel` over:
 
@@ -311,8 +311,8 @@ existing multiblock behaviour until a definition opts in (`blocks/*.json` only).
 
 ## 11. Docs touched by this plan
 
-`docs/config-reference.md` (new §11 planned blocks format), `docs/README.md`,
-`docs/model-authoring-guide.md` (§9 gate), `docs/pack-system.md` (carrier
+`docs/config-reference.md` (new §11 planned blocks format), `docs/index.md`,
+`docs/model-authoring.md` (§9 gate), `docs/pack-system.md` (carrier
 limits and light), `docs/mega-plan/04-gap-analysis.md`,
 `docs/mega-plan/06-feature-backlog.md`, `AGENTS.MD`, `CHANGELOG.md`,
 `devtools/skills/mineplus-model-authoring/SKILL.md`.

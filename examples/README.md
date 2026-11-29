@@ -1,6 +1,6 @@
 # 🧪 Mineplus Examples
 
-> **Navigate:** [Project README](../README.md) • [Docs Home](../docs/README.md) • [Config Reference](../docs/config-reference.md) • [Developer API](../docs/developer-api.md)
+> **Navigate:** [Project README](../README.md) • [Docs Home](../docs/index.md) • [Config Reference](../docs/config-reference.md) • [Developer API](../docs/developer-api.md)
 
 Everything in this folder is a **working, copyable example** for Mineplus' three-tier usage model. Each file is referenced from the documentation — pick your tier and start from a real file, not a blank page.
 

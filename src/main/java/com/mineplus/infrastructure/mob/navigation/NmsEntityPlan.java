@@ -136,7 +136,7 @@ final class NmsEntityPlan {
             return null;
         }
         NmsEntityPlan plan = PLANS.get(entity.getClass());
-        return plan;
+        return plan != null ? plan : resolveLive(entity);
     }
 
     /**
